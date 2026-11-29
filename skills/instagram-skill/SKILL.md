@@ -124,6 +124,32 @@ slide types and type rules: `references/design-rules.md`. In short:
 **The user's own photos and screenshots.** Use them as they are, or inside slides (`photo`,
 `screenshot`, `beforeafter`). `ig_check.py --fix` converts and fits them.
 
+**Optional Kling 3.0 Reels (Higgsfield CLI only).** When the user explicitly requests
+AI-generated footage, use the existing adapter (kept at `seedance_video.py` to avoid
+breaking existing commands), now hard-wired to Kling 3.0. It never publishes.
+
+```bash
+python3 scripts/seedance_video.py --prompt-file prompt.txt --image product.jpg --duration 5 --out reel/raw.mp4 --dry-run
+python3 scripts/seedance_video.py --prompt-file prompt.txt --image product.jpg --duration 5 --out reel/raw.mp4
+python3 scripts/compose_reel.py --clip reel/raw.mp4 --photo product.jpg --captions captions_ko.json --out reel/final.mp4
+```
+
+- Install the official Higgsfield CLI (`npm install -g @higgsfield/cli`) and run
+  `higgsfield auth login`. No separate API token. CLI generations consume credits.
+- Check `higgsfield model get kling3_0` and `higgsfield generate cost kling3_0 ...`
+  before the first paid generation. `--dry-run` never invokes the CLI or spends credits.
+- Only `kling3_0` is supported: default economy `std` mode, 9:16 output, 3–15s.
+  Accepts prompt alone or **one** actual product photo via `--start-image`.
+  Kling 3.0 does not accept Seedance's multi-reference modes or `--resolution` parameter.
+  `--no-audio` maps to Kling's `--sound off`.
+- Save generation ID in `reel/raw.job.json`; use `--resume` to poll the existing
+  generation instead of submitting another paid job. An old-model job is rejected.
+- For Korean slide/cover lettering, set `INSTAGRAM_SKILL_LANG=ko` or
+  `INSTAGRAM_KOREAN_FONT`. Existing English font defaults are unchanged.
+- Keep `compose_reel.py`, `reel.py`, `ig_check.py`, `preview.py` and WoopSocial
+  unchanged; verify product accuracy and require user approval before posting.
+- Korean Windows setup: `references/README_KO.md`.
+
 **Reels from the user's own video.** This skill finishes Reels; it doesn't edit footage.
 
 ```bash
