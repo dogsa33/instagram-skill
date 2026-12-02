@@ -1,0 +1,30 @@
+{
+  "version": "20261201-v9",
+  "duration": "69.750000",
+  "width": 720,
+  "height": 1280,
+  "fps": 24,
+  "scene_cuts": [
+    4.291666666666667,
+    13.625,
+    23.125,
+    38,
+    53,
+    67.25
+  ],
+  "cta_segment": [
+    53,
+    67.25
+  ],
+  "brand_only_segment": [
+    67.25,
+    69.75
+  ],
+  "brand_background_source": "#FFFFFF",
+  "cta_logo": false,
+  "instagram_post_url": "https://www.instagram.com/reel/DgZrmpOS-Hy/",
+  "all_motion_frames_reinspected": false,
+  "file": "final.mp4",
+  "sha256": "97212e9dfe8395cffd897c65d7f45f5a023284d774e9e1dc389c5e2dcd3d5fc1",
+  "role": "Approved pacing, voice, typography, product connection, centered CTA and white two-logo ending reference. The first horizontal clip is not the new full-screen layout rule."
+}

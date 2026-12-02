@@ -1,0 +1,63 @@
+{
+  "name": "발효 지식 카드뉴스 v4",
+  "user_approved": true,
+  "published_at": "2026-12-02T09:47:23+09:00",
+  "published_url": "https://www.instagram.com/p/DgbTRaPmppL/",
+  "pages": 10,
+  "dimensions": [
+    1080,
+    1350
+  ],
+  "photo_aspect_ratio": "4:5",
+  "product_pages": [
+    7,
+    8,
+    9
+  ],
+  "brand_only_page": 10,
+  "bgm": false,
+  "ai_setting": false,
+  "scope": "Visual and production reference, not proof of exact generated product details, current discounts or new publication authorization",
+  "files": [
+    {
+      "file": "slide-01.jpg",
+      "sha256": "a5b436205d4efcd52f4e79880dd1577ac2d7897e5eac7936523ea647f8eaa977"
+    },
+    {
+      "file": "slide-02.jpg",
+      "sha256": "b5dae95fe7d6d5a3574523ce073abc256767333fc55915a520daf7a71ccf925b"
+    },
+    {
+      "file": "slide-03.jpg",
+      "sha256": "b46e524da3e3f0ad8bc2de24cc666d0ed66bfdb3c09f9649f608e7e205a4591c"
+    },
+    {
+      "file": "slide-04.jpg",
+      "sha256": "2f7e278a4b5b74c506586b39caf916bd6db3142ebe87b1bab8a804c918cee1e5"
+    },
+    {
+      "file": "slide-05.jpg",
+      "sha256": "56147930211ab2a22239b49dd834fc2d311eebeddb8e0bb207e4ace65f9ece77"
+    },
+    {
+      "file": "slide-06.jpg",
+      "sha256": "3d432dd7d2671e78584c58535801afe86fde570e80e8d7765006f71a03599ea5"
+    },
+    {
+      "file": "slide-07.jpg",
+      "sha256": "ac24319b7da1658e52c9d20f85f9769a63b65d9986f7891dcd976d532f641d8b"
+    },
+    {
+      "file": "slide-08.jpg",
+      "sha256": "e6e22923e0a3a7f37d294009f320442a2f6c78e00e4c7960a905cf3d0329db7f"
+    },
+    {
+      "file": "slide-09.jpg",
+      "sha256": "09d710bd209a4dc96098da0e49b9ee6d32136dcea4d68c64da8de19b28099e57"
+    },
+    {
+      "file": "slide-10.jpg",
+      "sha256": "a950810f5e4e53ac17eb19a60ccdec48eea2761bc763ba028fba82125fd1c75b"
+    }
+  ]
+}

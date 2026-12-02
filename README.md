@@ -1,5 +1,31 @@
 # Instagram Skill for Claude Code, Codex, Cursor and OpenClaw
 
+## 골드브래드·우녹스몰 최신 운영 스킬
+
+**다른 PC에서 현재 자동화 작업을 시작하려면 [`skills/instagram-automation/`](skills/instagram-automation/)을 설치하세요.** 2026-12-02 현재 사용 중인 Codex 설치본을 기준으로 운영 지침, 제품 자료와 원본 사진, 승인 참고 릴스 v9, 카드뉴스 v4의 10장 이미지와 편집 원본을 함께 보관했습니다.
+
+- [한국어 설치·공유 안내](docs/instagram-automation-ko.md)
+- [스킬 시작 문서](skills/instagram-automation/SKILL.md)
+- [콘텐츠 제작 기준](skills/instagram-automation/references/content-cycle.md)
+- [Instagram·Threads·YouTube 게시 분담](skills/instagram-automation/references/social-publishing.md)
+- [공유본 파일 목록과 SHA-256](distribution/instagram-automation-manifest.json)
+
+다른 PC의 Codex에 다음과 같이 요청할 수 있습니다.
+
+```text
+https://github.com/dogsa33/instagram-skill 저장소의
+skills/instagram-automation 스킬을 설치해줘.
+참조 문서와 assets까지 모두 가져오고 파일 누락을 확인해줘.
+Higgsfield, ElevenLabs, Canva, WoopSocial, Metricool의 연결 상태를 확인하되
+콘텐츠 생성이나 게시·예약은 아직 실행하지 마.
+```
+
+이 설치는 제작 기준과 참고 자료를 가져옵니다. 기존 Codex 대화, 진행 중인 작업, 로그인·플러그인 연결, 예약 자동화는 이전하지 않습니다. 실제 게시·예약 상태는 연결 서비스에서 다시 확인합니다.
+
+아래의 기존 **`instagram-skill`**은 원래의 로컬 제작 도구입니다. 골드브래드 업무에는 **`instagram-automation`**을 명시해 사용하세요. 두 스킬은 실행 방식이 다르며, 기존 스킬의 로컬 제작·기본값으로 최신 운영 기준을 덮어쓰지 않습니다.
+
+---
+
 **Instagram Skill** is a free, open-source Instagram skill for Claude Code and other AI agents that makes, checks, previews and schedules Instagram posts: carousels, single images, Reels and Stories, for one account or many. You give your agent an idea, a link, notes, your photos or a video. It decides the format, writes the words, makes the media on your own computer, fixes every file Instagram would reject, shows you the posts exactly as they'll appear in the feed and the grid, and schedules them after you say yes:
 
 - carousels and single images rendered as 1080x1350 JPEGs, with a cover that survives the 3:4 profile grid;

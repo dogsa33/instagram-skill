@@ -1,0 +1,324 @@
+{
+  "skill": "instagram-automation",
+  "snapshot_date": "2026-12-02",
+  "source": "Active Codex-installed skill; private machine paths omitted.",
+  "file_count": 45,
+  "total_bytes": 49426065,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "bytes": 26884,
+      "sha256": "4075c4730bf1282259de06b1ccf12b5bf7c49377ec67086ef84eab1cbc387a85",
+      "source_sha256": "4075c4730bf1282259de06b1ccf12b5bf7c49377ec67086ef84eab1cbc387a85",
+      "distribution_change": null
+    },
+    {
+      "path": "agents/openai.yaml",
+      "bytes": 484,
+      "sha256": "47c6a08fb01d9d21384b12f5da9ee0014668d680da5e7b571d1ce3648469954b",
+      "source_sha256": "47c6a08fb01d9d21384b12f5da9ee0014668d680da5e7b571d1ce3648469954b",
+      "distribution_change": null
+    },
+    {
+      "path": "assets/products/goldbread-combination/stack-45.png",
+      "bytes": 1847270,
+      "sha256": "475e4dff1d39fd0b4d432da70caadd1d45ae3a22905face47a9094cee6ae8d98",
+      "source_sha256": "475e4dff1d39fd0b4d432da70caadd1d45ae3a22905face47a9094cee6ae8d98",
+      "distribution_change": null
+    },
+    {
+      "path": "assets/products/goldbread-combination/stack-front.png",
+      "bytes": 1802741,
+      "sha256": "5f427d3a3aee8ef11bc7b6d92451269568d529664b7d5f9b4c6ec82fe1f85533",
+      "source_sha256": "5f427d3a3aee8ef11bc7b6d92451269568d529664b7d5f9b4c6ec82fe1f85533",
+      "distribution_change": null
+    },
+    {
+      "path": "assets/products/goldbread-ef-423m/control-panel-real-02.jpg",
+      "bytes": 2439380,
+      "sha256": "b4707ef280108f643f05695e28a2833bfdc82e677504572ddfcc13c41b42bd4a",
+      "source_sha256": "b4707ef280108f643f05695e28a2833bfdc82e677504572ddfcc13c41b42bd4a",
+      "distribution_change": null
+    },
+    {
+      "path": "assets/products/goldbread-ef-423m/control-panel-real.jpg",
+      "bytes": 2315426,
+      "sha256": "4fd890c7ad6101f3c11783003676d515599a060ce60380cd289cec69688cd678",
+      "source_sha256": "4fd890c7ad6101f3c11783003676d515599a060ce60380cd289cec69688cd678",
+      "distribution_change": null
+    },
+    {
+      "path": "assets/products/goldbread-ef-423m/front.png",
+      "bytes": 2035719,
+      "sha256": "97010df2f16c231789bf269d5a8e90471a0e57bd8c06964acde751fc4e8b1589",
+      "source_sha256": "97010df2f16c231789bf269d5a8e90471a0e57bd8c06964acde751fc4e8b1589",
+      "distribution_change": null
+    },
+    {
+      "path": "assets/products/goldbread-ef-423m/hero-45.png",
+      "bytes": 2093389,
+      "sha256": "97e7c39b05bdf4466a0e39b8253c352fca8c74f61a4d9483dc610bbb00b4e253",
+      "source_sha256": "97e7c39b05bdf4466a0e39b8253c352fca8c74f61a4d9483dc610bbb00b4e253",
+      "distribution_change": null
+    },
+    {
+      "path": "assets/products/goldbread-ef-423m/interior-real.jpg",
+      "bytes": 3319837,
+      "sha256": "78c9a0c1e0367e0e67c38a69afffce55a090198b32c36ca6dcdcabd03a11e659",
+      "source_sha256": "78c9a0c1e0367e0e67c38a69afffce55a090198b32c36ca6dcdcabd03a11e659",
+      "distribution_change": null
+    },
+    {
+      "path": "assets/products/goldbread-ef-423m/rear.png",
+      "bytes": 1990108,
+      "sha256": "0e2f3fe24d5779cedfc452f7b338c0d0b68cb80c89f396a6ca201f25724c95d4",
+      "source_sha256": "0e2f3fe24d5779cedfc452f7b338c0d0b68cb80c89f396a6ca201f25724c95d4",
+      "distribution_change": null
+    },
+    {
+      "path": "assets/products/goldbread-ef-423m/side.png",
+      "bytes": 1866798,
+      "sha256": "7364a2b33c99bf8436fa291c64d0d9c06bae9fb67f8c51107139d0a3995e4415",
+      "source_sha256": "7364a2b33c99bf8436fa291c64d0d9c06bae9fb67f8c51107139d0a3995e4415",
+      "distribution_change": null
+    },
+    {
+      "path": "assets/products/goldbread-sw-1211/control-panel-real.jpg",
+      "bytes": 2123990,
+      "sha256": "4a87193045d44864f1ec562df939a974e6a2d1931bc0d9be3c1d1ca296760b64",
+      "source_sha256": "4a87193045d44864f1ec562df939a974e6a2d1931bc0d9be3c1d1ca296760b64",
+      "distribution_change": null
+    },
+    {
+      "path": "assets/products/goldbread-sw-1211/front.png",
+      "bytes": 1825223,
+      "sha256": "1bd1425bdb746ae431ce690d14e15ad9f0bd9f9e7e2690c4576902410e241ecd",
+      "source_sha256": "1bd1425bdb746ae431ce690d14e15ad9f0bd9f9e7e2690c4576902410e241ecd",
+      "distribution_change": null
+    },
+    {
+      "path": "assets/products/goldbread-sw-1211/hero-45.png",
+      "bytes": 1882657,
+      "sha256": "5054e3c86746c5a35ddcc850f7e9de21d8d1eb7ab1d7291fe3da59459f039301",
+      "source_sha256": "5054e3c86746c5a35ddcc850f7e9de21d8d1eb7ab1d7291fe3da59459f039301",
+      "distribution_change": null
+    },
+    {
+      "path": "assets/products/goldbread-sw-1211/rear.png",
+      "bytes": 1912918,
+      "sha256": "76ae8d73a75808532e173c76afff5b1a2de3a27b8e40eeb9125f52fb706ab11f",
+      "source_sha256": "76ae8d73a75808532e173c76afff5b1a2de3a27b8e40eeb9125f52fb706ab11f",
+      "distribution_change": null
+    },
+    {
+      "path": "assets/products/goldbread-sw-1211/side.png",
+      "bytes": 1934689,
+      "sha256": "e6aed458ae6114370e000a5235f6cb18a776d68e7a5a659d21544df36030f8c6",
+      "source_sha256": "e6aed458ae6114370e000a5235f6cb18a776d68e7a5a659d21544df36030f8c6",
+      "distribution_change": null
+    },
+    {
+      "path": "assets/references/baking-reel-v9/final.mp4",
+      "bytes": 12833678,
+      "sha256": "97212e9dfe8395cffd897c65d7f45f5a023284d774e9e1dc389c5e2dcd3d5fc1",
+      "source_sha256": "97212e9dfe8395cffd897c65d7f45f5a023284d774e9e1dc389c5e2dcd3d5fc1",
+      "distribution_change": null
+    },
+    {
+      "path": "assets/references/baking-reel-v9/reference.json",
+      "bytes": 785,
+      "sha256": "5db88d0b90805251d535f22fa98e77dbeba97403f59ed65a0c747e93464504bb",
+      "source_sha256": "5db88d0b90805251d535f22fa98e77dbeba97403f59ed65a0c747e93464504bb",
+      "distribution_change": null
+    },
+    {
+      "path": "assets/references/fermentation-carousel-v4/caption.txt",
+      "bytes": 300,
+      "sha256": "01695d6f6b0068f74836fdfa13302a89616d7c6c54fd78f8ab91b5044735bdcf",
+      "source_sha256": "01695d6f6b0068f74836fdfa13302a89616d7c6c54fd78f8ab91b5044735bdcf",
+      "distribution_change": null
+    },
+    {
+      "path": "assets/references/fermentation-carousel-v4/cards-text.json",
+      "bytes": 2330,
+      "sha256": "2ca0155303cdfd832d86ebb910d0f3f249a83d287470c15fb3e9256e02b23a94",
+      "source_sha256": "2ca0155303cdfd832d86ebb910d0f3f249a83d287470c15fb3e9256e02b23a94",
+      "distribution_change": null
+    },
+    {
+      "path": "assets/references/fermentation-carousel-v4/editable-source.zip",
+      "bytes": 2681107,
+      "sha256": "918614e2086b760008d13907c31bdf1c70aced7ddc9cd708af20c7769a971039",
+      "source_sha256": "918614e2086b760008d13907c31bdf1c70aced7ddc9cd708af20c7769a971039",
+      "distribution_change": null
+    },
+    {
+      "path": "assets/references/fermentation-carousel-v4/preview.jpg",
+      "bytes": 420491,
+      "sha256": "7f06550836b6ee232fcb5024ef342b1555356e1a9668572b741a04b3d8c15d2c",
+      "source_sha256": "7f06550836b6ee232fcb5024ef342b1555356e1a9668572b741a04b3d8c15d2c",
+      "distribution_change": null
+    },
+    {
+      "path": "assets/references/fermentation-carousel-v4/reference.json",
+      "bytes": 1863,
+      "sha256": "5661efbf4a399764efbe5ddce44ef66611aa7e5659a428407f5105bfd4e83f55",
+      "source_sha256": "fea737ccd6f1144c577ed17f873d5911613f5bf32e142b4d226e9caf7533d48c",
+      "distribution_change": "Removed Canva editor link; bundled editable source preserved."
+    },
+    {
+      "path": "assets/references/fermentation-carousel-v4/slide-01.jpg",
+      "bytes": 457725,
+      "sha256": "a5b436205d4efcd52f4e79880dd1577ac2d7897e5eac7936523ea647f8eaa977",
+      "source_sha256": "a5b436205d4efcd52f4e79880dd1577ac2d7897e5eac7936523ea647f8eaa977",
+      "distribution_change": null
+    },
+    {
+      "path": "assets/references/fermentation-carousel-v4/slide-02.jpg",
+      "bytes": 404047,
+      "sha256": "b5dae95fe7d6d5a3574523ce073abc256767333fc55915a520daf7a71ccf925b",
+      "source_sha256": "b5dae95fe7d6d5a3574523ce073abc256767333fc55915a520daf7a71ccf925b",
+      "distribution_change": null
+    },
+    {
+      "path": "assets/references/fermentation-carousel-v4/slide-03.jpg",
+      "bytes": 371440,
+      "sha256": "b46e524da3e3f0ad8bc2de24cc666d0ed66bfdb3c09f9649f608e7e205a4591c",
+      "source_sha256": "b46e524da3e3f0ad8bc2de24cc666d0ed66bfdb3c09f9649f608e7e205a4591c",
+      "distribution_change": null
+    },
+    {
+      "path": "assets/references/fermentation-carousel-v4/slide-04.jpg",
+      "bytes": 396345,
+      "sha256": "2f7e278a4b5b74c506586b39caf916bd6db3142ebe87b1bab8a804c918cee1e5",
+      "source_sha256": "2f7e278a4b5b74c506586b39caf916bd6db3142ebe87b1bab8a804c918cee1e5",
+      "distribution_change": null
+    },
+    {
+      "path": "assets/references/fermentation-carousel-v4/slide-05.jpg",
+      "bytes": 469082,
+      "sha256": "56147930211ab2a22239b49dd834fc2d311eebeddb8e0bb207e4ace65f9ece77",
+      "source_sha256": "56147930211ab2a22239b49dd834fc2d311eebeddb8e0bb207e4ace65f9ece77",
+      "distribution_change": null
+    },
+    {
+      "path": "assets/references/fermentation-carousel-v4/slide-06.jpg",
+      "bytes": 466800,
+      "sha256": "3d432dd7d2671e78584c58535801afe86fde570e80e8d7765006f71a03599ea5",
+      "source_sha256": "3d432dd7d2671e78584c58535801afe86fde570e80e8d7765006f71a03599ea5",
+      "distribution_change": null
+    },
+    {
+      "path": "assets/references/fermentation-carousel-v4/slide-07.jpg",
+      "bytes": 409161,
+      "sha256": "ac24319b7da1658e52c9d20f85f9769a63b65d9986f7891dcd976d532f641d8b",
+      "source_sha256": "ac24319b7da1658e52c9d20f85f9769a63b65d9986f7891dcd976d532f641d8b",
+      "distribution_change": null
+    },
+    {
+      "path": "assets/references/fermentation-carousel-v4/slide-08.jpg",
+      "bytes": 446715,
+      "sha256": "e6e22923e0a3a7f37d294009f320442a2f6c78e00e4c7960a905cf3d0329db7f",
+      "source_sha256": "e6e22923e0a3a7f37d294009f320442a2f6c78e00e4c7960a905cf3d0329db7f",
+      "distribution_change": null
+    },
+    {
+      "path": "assets/references/fermentation-carousel-v4/slide-09.jpg",
+      "bytes": 426078,
+      "sha256": "09d710bd209a4dc96098da0e49b9ee6d32136dcea4d68c64da8de19b28099e57",
+      "source_sha256": "09d710bd209a4dc96098da0e49b9ee6d32136dcea4d68c64da8de19b28099e57",
+      "distribution_change": null
+    },
+    {
+      "path": "assets/references/fermentation-carousel-v4/slide-10.jpg",
+      "bytes": 64926,
+      "sha256": "a950810f5e4e53ac17eb19a60ccdec48eea2761bc763ba028fba82125fd1c75b",
+      "source_sha256": "a950810f5e4e53ac17eb19a60ccdec48eea2761bc763ba028fba82125fd1c75b",
+      "distribution_change": null
+    },
+    {
+      "path": "references/carousel-production.md",
+      "bytes": 9865,
+      "sha256": "e57d878fab5c8158b76ccfd711375b0ad10c72f3a397fa05b972c204b0bf774f",
+      "source_sha256": "fe2cb2aa72eaae6b4345caf0f7f81e5aa9aad492b7cef3a0c63f9737a85cbea9",
+      "distribution_change": "Removed Canva editor link; bundled editable source preserved."
+    },
+    {
+      "path": "references/content-cycle.md",
+      "bytes": 10638,
+      "sha256": "319a8045dd53a808475e20e7107a856a1c9e9db7d8971f17c22ed595bf111f58",
+      "source_sha256": "319a8045dd53a808475e20e7107a856a1c9e9db7d8971f17c22ed595bf111f58",
+      "distribution_change": null
+    },
+    {
+      "path": "references/image-production.md",
+      "bytes": 16593,
+      "sha256": "49543eef850553fd1600b9d38cb9eb618cba1ad3a61ae1b18c3ffa89be3f8802",
+      "source_sha256": "49543eef850553fd1600b9d38cb9eb618cba1ad3a61ae1b18c3ffa89be3f8802",
+      "distribution_change": null
+    },
+    {
+      "path": "references/korean-ad-typography.md",
+      "bytes": 15593,
+      "sha256": "1728ca3d204e1871d6da346dd6ad5c340a0576344c0c6f1ee697302a6e3ff8fd",
+      "source_sha256": "1728ca3d204e1871d6da346dd6ad5c340a0576344c0c6f1ee697302a6e3ff8fd",
+      "distribution_change": null
+    },
+    {
+      "path": "references/plugin-capabilities.md",
+      "bytes": 12744,
+      "sha256": "ea2af63a4a43428894520faee5ea6cb5904976ca75c0fc4f5141dbb42708b0ce",
+      "source_sha256": "ea2af63a4a43428894520faee5ea6cb5904976ca75c0fc4f5141dbb42708b0ce",
+      "distribution_change": null
+    },
+    {
+      "path": "references/products/goldbread-combination-and-scale.md",
+      "bytes": 7179,
+      "sha256": "e9e18b63930b2ed6ff58dee01ffff79020a140a72a6f2ffe0f54cc6416d32fa6",
+      "source_sha256": "e9e18b63930b2ed6ff58dee01ffff79020a140a72a6f2ffe0f54cc6416d32fa6",
+      "distribution_change": null
+    },
+    {
+      "path": "references/products/goldbread-ef-423m.md",
+      "bytes": 7476,
+      "sha256": "fc3b48e880b97a689d46e36e7e90298a6e8e8d9b721b337890f0bff2beb0dd60",
+      "source_sha256": "fc3b48e880b97a689d46e36e7e90298a6e8e8d9b721b337890f0bff2beb0dd60",
+      "distribution_change": null
+    },
+    {
+      "path": "references/products/goldbread-ef-423m/GOLDBREAD_EF-423M_Product_Knowledge.txt",
+      "bytes": 19256,
+      "sha256": "5fa9b1f5cf97426a8ef9281c8582bec2caf001672ee489383a1db9d8b959d75e",
+      "source_sha256": "5fa9b1f5cf97426a8ef9281c8582bec2caf001672ee489383a1db9d8b959d75e",
+      "distribution_change": null
+    },
+    {
+      "path": "references/products/goldbread-sw-1211.md",
+      "bytes": 6418,
+      "sha256": "c41731c790d5086d6c5e0c1ded853711b2cf2a0e3ff136036d8f8b301fadce78",
+      "source_sha256": "c41731c790d5086d6c5e0c1ded853711b2cf2a0e3ff136036d8f8b301fadce78",
+      "distribution_change": null
+    },
+    {
+      "path": "references/products/goldbread-sw-1211/GOLDBREAD_SW-1211_Product_Knowledge.txt",
+      "bytes": 19447,
+      "sha256": "12958cad783dba362aa528364b4e00784b31189b2774a9fc35b34039d2f5d96a",
+      "source_sha256": "12958cad783dba362aa528364b4e00784b31189b2774a9fc35b34039d2f5d96a",
+      "distribution_change": null
+    },
+    {
+      "path": "references/reels-operations.md",
+      "bytes": 21523,
+      "sha256": "59fccfb0405301fd0995bbbd794f20dede0266584d6996f763f5a3a8fb2fdf0a",
+      "source_sha256": "59fccfb0405301fd0995bbbd794f20dede0266584d6996f763f5a3a8fb2fdf0a",
+      "distribution_change": null
+    },
+    {
+      "path": "references/social-publishing.md",
+      "bytes": 8947,
+      "sha256": "523617765724f46707a2b0a0a09b122825b640f2de3e361135c3c79129d57ab6",
+      "source_sha256": "523617765724f46707a2b0a0a09b122825b640f2de3e361135c3c79129d57ab6",
+      "distribution_change": null
+    }
+  ]
+}

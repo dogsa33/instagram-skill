@@ -1,0 +1,58 @@
+# 채널 분담과 게시 절차
+
+2026-12-02 (Asia/Seoul) 사용자가 확정하고 실제 게시까지 확인한 경로다. 계정명은 대상을 찾는 기준이고 계정 ID·권한·연결 상태·요금 한도는 실행 시 현재 도구에서 다시 확인한다. 저장된 링크와 과거 승인만으로 새 게시를 시작하지 않는다.
+
+## 채널과 서비스
+
+| 서비스 | 현재 대상 | 사용할 형식 |
+|---|---|---|
+| WoopSocial | Instagram @unoxmall | 릴스와 같은 주제의 사진 카드뉴스 |
+| WoopSocial | Threads @unoxmall | 같은 최종 영상과 순서가 확인된 카드뉴스 이미지 묶음, 각각 별도 게시물 |
+| Metricool | YouTube 오븐짱 TV (@ovenjang) | 승인된 최종 영상의 Short |
+
+처음 제안했던 Metricool Threads / WoopSocial YouTube 배치는 현재 설정이 아니다. 사용자 지정 서비스에 게시하고, 특정 채널만 요청했으면 다른 채널에는 게시하지 않는다. 예를 들어 “인스타에 올라간 릴스와 카드뉴스를 쓰레드에”는 Threads 두 게시물이며 Instagram 재게시가 아니다. “전체 루프로 게시”라는 명시 요청은 승인된 최종 콘텐츠와 캡션·형식·계정 범위에서 위 채널에 배포하되, Skill을 저장하거나 연결 확인만 하는 요청은 게시 승인이 아니다. 자동 삭제·추가 복제·스토리는 추가하지 않는다.
+
+## 게시 전 공통 확인
+
+- 현재 계정과 최근 게시·예약·전송 중 상태를 확인한다. 사용자가 “동일한 것 하나 더”를 명시하면 해당 수량의 재게시를 허용하되 같은 요청을 두 번 제출하지 않는다. 기존 게시물은 삭제하지 않는다.
+- 같은 영상·표지·음성·BGM·카드뉴스 이미지 순서를 재사용한다. 게시를 위해 승인된 원본을 재생성하거나 새 비용을 들이지 않는다. 기존 사진 카드뉴스는 사진 묶음으로 유지한다.
+- 실제 게시 플랫폼에서 사용자가 수정한 캡션을 우선한다. 오래된 WoopSocial 기록에 남아 있는 긴 링크·조건 나열을 최신 캡션으로 오인하지 않는다. 현재 게시 화면이나 확인된 최종본과 대조하고, 새 지식 콘텐츠는 간결한 캡션 기준을 따른다.
+- 매체별 최종본·대상·즉시/예약·공개 범위가 이미 명확하게 승인됐다면 같은 허가를 반복 요청하지 않는다. 기획 승인·생성 비용 승인과 게시 승인을 구분한다.
+
+## WoopSocial: Instagram과 Threads
+
+1. `social_accounts_list`로 플랫폼·username·CONNECTED·projectId를 확인한다. 하나의 게시 요청에 든 모든 계정과 미디어는 같은 프로젝트여야 한다.
+2. `media_list`의 기존 미디어를 재사용한다. Instagram 릴스는 VIDEO 1개와 승인된 표지, 카드뉴스는 IMAGE를 한 content의 media 배열에 순서대로 넣는다. 실제 파일이 없으면 media_uploads 세션과 바이트 전송·READY 확인을 완료한다.
+3. 현재 `schema_describe`를 확인한다. Instagram은 `postType: REEL` 또는 `POST`와 `isAiGeneratedContent: false`를 사용한다. Threads는 `platform: THREADS`와 실제 socialAccountId를 사용하며 Instagram 전용 postType·cover·AI 필드를 그대로 보내지 않는다.
+4. Threads는 같은 최종 영상 게시물 1개와 카드뉴스 이미지 묶음 게시물 1개로 보낸다. 긴 릴스 본문은 현재 글자 수 제한에 맞춰 질문·핵심 지식·판매처·간결한 출처로 줄인다. 2026-12-02 실제 테스트는 원본 69.75초 영상과 동일 순서 이미지 10장을 각각 하나의 게시물로 검증·게시했다. 이 성공을 영구 플랫폼 상한이나 모든 영상 길이의 보장으로 만들지 않는다.
+5. 완성된 요청 그대로 `posts_validate`하고 errors·warnings를 확인한 뒤 승인된 요청을 한 번 생성한다. 현재 Threads content 배열을 답글 연속 게시 기능으로 오해하지 않는다. 여러 content 항목은 현재 스키마에서 Threads용 답글 체인이 아니다.
+6. parent post ID와 대상 ID로 `posts_get`을 조회한다. NOT_STARTED·SENDING은 접수·전송 상태이지 실패나 완료가 아니다. 이 상태에서 복제 제출하지 않는다. PUBLISHED와 실제 Threads/Instagram URL이 확인될 때만 완료로 보고한다. 실패면 해당 오류와 미완료 항목을 알리고 성공한 건을 다시 보내지 않는다.
+
+Threads 이미지 게시에 Instagram 앱 음악을 자동 추가했다고 하지 않는다. 실제 지원되는 음악 선택 필드가 없다면 그대로 음악 없는 이미지 묶음으로 게시한다. AI 표시 선호는 끔이지만 실제 지원되는 플랫폼별 필드만 사용하며 자체 라벨 제거를 보장하지 않는다.
+
+## Metricool: YouTube 숏츠
+
+- 설치됨, Metricool 로그인, YouTube 연결, 이 채팅의 MCP 도구 노출, 실제 게시 성공은 각각 다른 확인 항목이다. Metricool 도구가 있으면 그 도구와 현재 스키마를 우선한다. 2026-12-02에는 플러그인 설치와 YouTube 연결을 확인했지만 MCP 도구가 노출되지 않아 웹 화면으로 게시했다. 이를 MCP 게시 성공으로 표현하지 않는다.
+- 공식 지원 웹 경로는 Planning → Create post → YouTube → **Short**다. 대상 미리보기의 채널이 오븐짱 TV인지 확인한다. 표준 Video를 자동 선택한 채로 진행하지 않는다.
+- 기존 완성 영상을 From computer로 올리거나, 실제 원본 영상 HTTPS URL이 있으면 Video upload → **From URL**로 가져온다. WoopSocial이 반환한 원본 영상 URL로 가져오기·미리보기·Accept 후 게시를 실제 완료했다. media ID를 URL로 추측하거나 파일을 변형하지 않는다. 로컬 파일 접근 권한이 없으면 이를 비용·구독 문제로 오인하지 않고 정상 지원되는 URL 가져오기나 필요한 사용자 단계로 처리한다.
+- 제목은 후킹 질문을 활용한다. 설명·해시태그는 승인된 Instagram 내용과 같게 하고 마지막에 **“구독과 좋아요는 영상 제작에 큰 힘이 됩니다.”**를 추가한다. 이번처럼 동일 재게시를 요청하면 확인된 기존 제목·설명을 그대로 사용한다.
+- 공개 범위는 승인된 Public, 일반 베이킹 콘텐츠는 not made for kids로 설정하고, AI-generated content는 사용자 선호에 따라 실제 지원 옵션에서 끔으로 둔다. 대상이 달라지면 사실에 맞게 설정한다. **Notify subscribers는 기본 끔**으로 두고 사용자가 알림을 별도로 요청한 경우에만 켠다.
+- 제목·설명·영상·Short·채널·공개 범위·시청 대상·알림 설정을 확인하고 Publish now 또는 승인 시각으로 한 번 게시한다. List의 **Published와 실제 YouTube Shorts URL**을 확인한다. 응답이 불명확하면 기존 목록에서 상태를 복구하고 재제출하지 않는다. 유튜브 실패를 WoopSocial이나 다른 계정으로 임의 우회하지 않는다.
+
+## 무료 플랜과 정기 실행
+
+2026-12-02 공식 안내 확인 기준 WoopSocial Free는 SNS 2계정과 MCP, Metricool Free는 브랜드 1개·월 게시 20개와 MCP를 제공했다. 두 업체의 한도는 별개이며 “ChatGPT에서 무료 MCP를 2개 제공”하는 정책이 아니다. Metricool API의 유료 조건과 MCP의 무료 지원을 혼동하지 않는다. 월 30개 운영을 무료 20개 한도 안에서 할 수 있다고 약속하지 않고, 정기 운영 전에 계정의 실제 사용량과 최신 요금·한도를 확인한다.
+
+Skill 문서 저장은 실행 가능한 제작·게시 지침을 보존하는 일이다. 예약 게시 기능과 매일 Codex를 자동 실행하는 스케줄러는 별개다. 현재는 건별 승인 테스트이며, 정기 일정을 요청받았을 때만 실제 지원 도구로 기간·빈도·콘텐츠·비용·승인 조건을 설정한다.
+
+## 실제 완료 참고
+
+아래는 같은 최종 영상과 카드뉴스로 경로를 확인한 역사적 사례다. 새 작업에서는 실제 계정·미디어·상태를 조회한다.
+
+- Metricool YouTube Short: https://www.youtube.com/shorts/aXGCEoZjIoM
+- WoopSocial Instagram Reel: https://www.instagram.com/reel/Dgbzlt_JaCc/
+- WoopSocial Instagram 카드뉴스 10장: https://www.instagram.com/p/DgbzxAAlbaW/
+- WoopSocial Threads 영상: https://www.threads.com/@unoxmall/post/Dgb0gTKM6oR
+- WoopSocial Threads 이미지 10장: https://www.threads.com/@unoxmall/post/Dgb0y91lQL5
+
+기존 [카드뉴스 참고본](carousel-production.md)과 [운영 루프](content-cycle.md)의 제작·디자인·제품 보존 기준은 그대로 적용한다. 게시 경로를 바꾼다고 원본 비율·전문 자막·따뜻한 포인트색·Hyuk·문장 단위 컷·흰색 로고 엔딩을 변경하지 않는다.
