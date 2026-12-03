@@ -3,13 +3,13 @@
   "snapshot_date": "2026-12-04",
   "source": "Active Codex-installed skill; private machine paths omitted.",
   "file_count": 45,
-  "total_bytes": 49441784,
+  "total_bytes": 49447119,
   "files": [
     {
       "path": "SKILL.md",
-      "bytes": 28511,
-      "sha256": "e37660a14380cfc752489e57fa1c3446018470bd54dd4fffb3b6c02684145430",
-      "source_sha256": "e37660a14380cfc752489e57fa1c3446018470bd54dd4fffb3b6c02684145430",
+      "bytes": 28808,
+      "sha256": "9979771a9f7c9db9ab76fe9ebd450c79464a235b6363d42bcc758486df60d853",
+      "source_sha256": "9979771a9f7c9db9ab76fe9ebd450c79464a235b6363d42bcc758486df60d853",
       "distribution_change": null
     },
     {
@@ -238,16 +238,16 @@
     },
     {
       "path": "references/carousel-production.md",
-      "bytes": 15855,
-      "sha256": "3edf33b2d906424db410f635b910e5f9a6edf3d0a63b334059b518c1e6242d27",
-      "source_sha256": "b32938c301ff622b5d75ec79de514921a6ef1b8c9e9928cb770dd5136ae5ae1c",
+      "bytes": 17026,
+      "sha256": "13c9e8419f7bb6049e19101e7414d9587bf335391d1481b38133970ed4aded6d",
+      "source_sha256": "5d66155aa79eb80bc32097d845fc86f13bb4e316108a720272b68514c4ec6a54",
       "distribution_change": "Removed Canva editor link; bundled editable source preserved."
     },
     {
       "path": "references/content-cycle.md",
-      "bytes": 15766,
-      "sha256": "0f7aea7d5c43584609e83c864d9763d9731247ee2500cfe7701a56e6f7c07df5",
-      "source_sha256": "0f7aea7d5c43584609e83c864d9763d9731247ee2500cfe7701a56e6f7c07df5",
+      "bytes": 18978,
+      "sha256": "a56bba380f2e6cfebfd36780e3b6dda24ae078bbbd7db1bd7753747656c22d30",
+      "source_sha256": "a56bba380f2e6cfebfd36780e3b6dda24ae078bbbd7db1bd7753747656c22d30",
       "distribution_change": null
     },
     {
@@ -259,9 +259,9 @@
     },
     {
       "path": "references/korean-ad-typography.md",
-      "bytes": 16021,
-      "sha256": "5ac1c6c6f2679f133de24fa71e45f5952d7991bc43e05c04543c9e70239eb5d1",
-      "source_sha256": "5ac1c6c6f2679f133de24fa71e45f5952d7991bc43e05c04543c9e70239eb5d1",
+      "bytes": 16330,
+      "sha256": "0550d532b32c4e134ee525fc07c3ebc6016b56264ea658afe862724b04211617",
+      "source_sha256": "0550d532b32c4e134ee525fc07c3ebc6016b56264ea658afe862724b04211617",
       "distribution_change": null
     },
     {
@@ -308,9 +308,9 @@
     },
     {
       "path": "references/reels-operations.md",
-      "bytes": 21866,
-      "sha256": "25e8575257669a45916a6845d20e6bb40effe6d0f4cf624a5956eb06e190ef76",
-      "source_sha256": "25e8575257669a45916a6845d20e6bb40effe6d0f4cf624a5956eb06e190ef76",
+      "bytes": 22212,
+      "sha256": "615fb25fb9e4c606590d487f4371e57a58f5d80fb87d847846bb7f7f4515c8c6",
+      "source_sha256": "615fb25fb9e4c606590d487f4371e57a58f5d80fb87d847846bb7f7f4515c8c6",
       "distribution_change": null
     },
     {
