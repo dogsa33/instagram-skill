@@ -1,6 +1,6 @@
 interface:
   display_name: "Instagram Automation"
   short_description: "베이킹 콘텐츠 제작과 Instagram·Threads·YouTube 게시 및 성과 분석"
-  default_prompt: "$instagram-automation을 사용해 승인 참고본과 최신 제작 기준에 따라 베이킹 콘텐츠를 만들고, 승인 범위의 Instagram·Threads는 WoopSocial로, YouTube 숏츠는 Metricool로 게시한 뒤 실제 완료와 성과를 확인해줘."
+  default_prompt: "$instagram-automation을 사용해 승인 참고본과 최신 제작 기준에 따라 미리캔버스 카드뉴스와 베이킹 릴스를 만들고, 승인 범위의 Instagram·Threads는 WoopSocial로, YouTube 숏츠는 Metricool로 게시한 뒤 실제 완료와 성과를 확인해줘."
 policy:
   allow_implicit_invocation: true

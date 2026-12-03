@@ -1,6 +1,6 @@
 # 연결 도구 확인 기록
 
-초기 확인: 2026-11-25–26, 운영 사례 추가: 2026-12-02 (Asia/Seoul). 본 문서는 하나의 Instagram Automation Skill에 속한 참고 자료다. 별도 Skill이나 실행 프로그램이 아니다. 도구와 계정 권한은 변경될 수 있으므로 실제 실행 시 최신 스키마를 확인한다.
+초기 확인: 2026-11-25–26, 운영 사례 추가: 2026-12-02, 미리캔버스 전환: 2026-12-03 (Asia/Seoul). 본 문서는 하나의 Instagram Automation Skill에 속한 참고 자료다. 별도 Skill이나 실행 프로그램이 아니다. 도구와 계정 권한은 변경될 수 있으므로 실제 실행 시 최신 스키마를 확인한다.
 
 현재 운영은 승인된 지식형 릴스와 카드뉴스, 같은 콘텐츠의 Threads 배포, 요청된 YouTube 숏츠를 제작·게시하고 성과를 확인하는 흐름이다. 현재 경로와 실제 게시 사례는 [채널 분담과 게시 절차](social-publishing.md)를 따른다. [운영 루프](content-cycle.md)와 [카드뉴스 제작법](carousel-production.md)을 따른다. 아래 기능 목록은 승인 없는 형식 확장·새 게시 지시가 아니다. Skill 문서 자체는 매일 실행되는 백그라운드 서비스가 아니다.
 
@@ -8,6 +8,7 @@
 
 | 업무 | 확인된 도구 | 조건 |
 |---|---|---|
+| 카드뉴스 편집 | MiriCanvas ping, 템플릿·요소 검색, 계획 검증·생성·편집·미리보기·내보내기 도구 | 2026-12-03부터 기본 제작 도구. ping 정상과 브라우저 unox2014 Pro 확인. 카드뉴스의 실제 생성·저장·내보내기는 전환 후 첫 제작에서 검증한다. |
 | 모델 확인 | Higgsfield models_search, models_get | 조회만 하며 작업을 생성하지 않는다. |
 | 비용 견적 | estimate_image_cost, estimate_video_cost | 생성 제출 없이 견적. HTTPS 참조를 넣으면 보관함 가져오기가 발생할 수 있다. |
 | 제품 사진 기반 생성 | generate_image, generate_video | 승인 후에만 사용. 실제 생성 품질과 제품 보존은 이번 구축에서 시험하지 않았다. |
@@ -20,6 +21,14 @@
 | YouTube 숏츠 게시 | Metricool 현재 도구 또는 웹 Planning | 2026-12-02 웹 Short·From URL·Publish now로 기존 영상을 게시하고 Published와 Shorts URL을 확인했다. MCP 게시 호출 성공으로 표현하지 않는다. |
 | 예약 전 수정 | social_account_posts_update | NOT_STARTED인 대상 게시물만 수정. 필드 전체 대체 의미에 유의한다. |
 | 성과 | social_account_posts_list_analytics, social_accounts_get_analytics | 실제 반환 지표와 수집 시각만 사용한다. 게시별 분석은 WoopSocial이 추적하는 게시물 범위, 계정 분석은 계정 전체 활동이다. |
+
+## 미리캔버스 카드뉴스 운영
+
+2026-12-03 새 카드뉴스는 Canva 대신 미리캔버스로 편집한다. [카드뉴스 제작 기준](carousel-production.md)의 현재 절차를 따른다. 사용 가능한 유료 사진·요소·템플릿은 실제 tier와 미리보기를 확인해 활용하며 추가 AI 생성·별도 유료 자산까지 무제한 무료라고 가정하지 않는다. 기존 Higgsfield 생성 모델과 ElevenLabs Hyuk, 게시 서비스는 이번 전환으로 바꾸지 않는다.
+
+현재 도구에는 템플릿 검색·구조·원본 미리보기, 계획 개요·레이아웃, plan 검증·디자인 생성·후편집, 사용자 이미지 등록, 브랜드 키트·폰트 등록, PNG/JPG/PDF/PPTX/MP4/GIF 내보내기가 노출된다. 각 작업은 해당 단계의 현재 `get_miricanvas_guide`와 실제 스키마를 확인한다. 도구가 있다는 사실은 모든 비율·글꼴·유료 자산의 적용 성공 증거가 아니다.
+
+사진 카드뉴스 내보내기는 실제 PNG/JPG 개별 페이지(mergePages=false)로 한다. 성공한 designId·저장 워크스페이스·모든 페이지 미리보기·다운로드 준비와 최종 파일을 확인한다. 과거 Canva HTML ZIP 가져오기 성공을 미리캔버스 지원으로 확대하지 않는다. 연결·도구 확인과 실제 새 디자인 생성 검증을 구분한다.
 
 ## 모델 선택 시 참고
 

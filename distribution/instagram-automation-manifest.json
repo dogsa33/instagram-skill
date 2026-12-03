@@ -1,22 +1,22 @@
 {
   "skill": "instagram-automation",
-  "snapshot_date": "2026-12-02",
+  "snapshot_date": "2026-12-03",
   "source": "Active Codex-installed skill; private machine paths omitted.",
   "file_count": 45,
-  "total_bytes": 49429306,
+  "total_bytes": 49438047,
   "files": [
     {
       "path": "SKILL.md",
-      "bytes": 27372,
-      "sha256": "e2f4923c769160aeed26b36ca211b9c15885f7f8686de48114fb203bcbe47b37",
-      "source_sha256": "e2f4923c769160aeed26b36ca211b9c15885f7f8686de48114fb203bcbe47b37",
+      "bytes": 28228,
+      "sha256": "3aee49f26ec9543f6e88beb35863152beee48a905fbbd08352a2b9ff56807bed",
+      "source_sha256": "3aee49f26ec9543f6e88beb35863152beee48a905fbbd08352a2b9ff56807bed",
       "distribution_change": null
     },
     {
       "path": "agents/openai.yaml",
-      "bytes": 484,
-      "sha256": "47c6a08fb01d9d21384b12f5da9ee0014668d680da5e7b571d1ce3648469954b",
-      "source_sha256": "47c6a08fb01d9d21384b12f5da9ee0014668d680da5e7b571d1ce3648469954b",
+      "bytes": 513,
+      "sha256": "c2fc7912ee880a5c392ce07ad601ac22fe521e6e2ab62e231a886e0f68ec565b",
+      "source_sha256": "c2fc7912ee880a5c392ce07ad601ac22fe521e6e2ab62e231a886e0f68ec565b",
       "distribution_change": null
     },
     {
@@ -238,23 +238,23 @@
     },
     {
       "path": "references/carousel-production.md",
-      "bytes": 9865,
-      "sha256": "e57d878fab5c8158b76ccfd711375b0ad10c72f3a397fa05b972c204b0bf774f",
-      "source_sha256": "fe2cb2aa72eaae6b4345caf0f7f81e5aa9aad492b7cef3a0c63f9737a85cbea9",
+      "bytes": 15379,
+      "sha256": "7a0e3b631e381fa1a4cfa11a7e1f70476fd9cfc6fe686fa6e8b6ab43cfadf07f",
+      "source_sha256": "4b1ef850c033ea06231ead4d92ac2940db4d19d8c9e1d843bdbb38d813d941be",
       "distribution_change": "Removed Canva editor link; bundled editable source preserved."
     },
     {
       "path": "references/content-cycle.md",
-      "bytes": 12963,
-      "sha256": "a16a8186c40cbb59f88b20d5ac6e0d1db6318ea320e3833fedbfba1e4f05d1f4",
-      "source_sha256": "a16a8186c40cbb59f88b20d5ac6e0d1db6318ea320e3833fedbfba1e4f05d1f4",
+      "bytes": 13131,
+      "sha256": "60746157121dc858c29cf249040ac116461e02ff1ee67c1feacc904b5a933813",
+      "source_sha256": "60746157121dc858c29cf249040ac116461e02ff1ee67c1feacc904b5a933813",
       "distribution_change": null
     },
     {
       "path": "references/image-production.md",
-      "bytes": 16593,
-      "sha256": "49543eef850553fd1600b9d38cb9eb618cba1ad3a61ae1b18c3ffa89be3f8802",
-      "source_sha256": "49543eef850553fd1600b9d38cb9eb618cba1ad3a61ae1b18c3ffa89be3f8802",
+      "bytes": 17024,
+      "sha256": "f8ac214240bd0f5a53b15f3f63b375ab015b4c99b47b85e527912d5f09f58b26",
+      "source_sha256": "f8ac214240bd0f5a53b15f3f63b375ab015b4c99b47b85e527912d5f09f58b26",
       "distribution_change": null
     },
     {
@@ -266,9 +266,9 @@
     },
     {
       "path": "references/plugin-capabilities.md",
-      "bytes": 12744,
-      "sha256": "ea2af63a4a43428894520faee5ea6cb5904976ca75c0fc4f5141dbb42708b0ce",
-      "source_sha256": "ea2af63a4a43428894520faee5ea6cb5904976ca75c0fc4f5141dbb42708b0ce",
+      "bytes": 14487,
+      "sha256": "b69e3aad9b8e7f618e0ba8e4427c518059c467659c4016f823e8b58d800e88ab",
+      "source_sha256": "b69e3aad9b8e7f618e0ba8e4427c518059c467659c4016f823e8b58d800e88ab",
       "distribution_change": null
     },
     {
