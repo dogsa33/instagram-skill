@@ -1,15 +1,15 @@
 {
   "skill": "instagram-automation",
-  "snapshot_date": "2026-12-03",
+  "snapshot_date": "2026-12-04",
   "source": "Active Codex-installed skill; private machine paths omitted.",
   "file_count": 45,
-  "total_bytes": 49438047,
+  "total_bytes": 49441784,
   "files": [
     {
       "path": "SKILL.md",
-      "bytes": 28228,
-      "sha256": "3aee49f26ec9543f6e88beb35863152beee48a905fbbd08352a2b9ff56807bed",
-      "source_sha256": "3aee49f26ec9543f6e88beb35863152beee48a905fbbd08352a2b9ff56807bed",
+      "bytes": 28511,
+      "sha256": "e37660a14380cfc752489e57fa1c3446018470bd54dd4fffb3b6c02684145430",
+      "source_sha256": "e37660a14380cfc752489e57fa1c3446018470bd54dd4fffb3b6c02684145430",
       "distribution_change": null
     },
     {
@@ -238,16 +238,16 @@
     },
     {
       "path": "references/carousel-production.md",
-      "bytes": 15379,
-      "sha256": "7a0e3b631e381fa1a4cfa11a7e1f70476fd9cfc6fe686fa6e8b6ab43cfadf07f",
-      "source_sha256": "4b1ef850c033ea06231ead4d92ac2940db4d19d8c9e1d843bdbb38d813d941be",
+      "bytes": 15855,
+      "sha256": "3edf33b2d906424db410f635b910e5f9a6edf3d0a63b334059b518c1e6242d27",
+      "source_sha256": "b32938c301ff622b5d75ec79de514921a6ef1b8c9e9928cb770dd5136ae5ae1c",
       "distribution_change": "Removed Canva editor link; bundled editable source preserved."
     },
     {
       "path": "references/content-cycle.md",
-      "bytes": 13131,
-      "sha256": "60746157121dc858c29cf249040ac116461e02ff1ee67c1feacc904b5a933813",
-      "source_sha256": "60746157121dc858c29cf249040ac116461e02ff1ee67c1feacc904b5a933813",
+      "bytes": 15766,
+      "sha256": "0f7aea7d5c43584609e83c864d9763d9731247ee2500cfe7701a56e6f7c07df5",
+      "source_sha256": "0f7aea7d5c43584609e83c864d9763d9731247ee2500cfe7701a56e6f7c07df5",
       "distribution_change": null
     },
     {
@@ -308,9 +308,9 @@
     },
     {
       "path": "references/reels-operations.md",
-      "bytes": 21523,
-      "sha256": "59fccfb0405301fd0995bbbd794f20dede0266584d6996f763f5a3a8fb2fdf0a",
-      "source_sha256": "59fccfb0405301fd0995bbbd794f20dede0266584d6996f763f5a3a8fb2fdf0a",
+      "bytes": 21866,
+      "sha256": "25e8575257669a45916a6845d20e6bb40effe6d0f4cf624a5956eb06e190ef76",
+      "source_sha256": "25e8575257669a45916a6845d20e6bb40effe6d0f4cf624a5956eb06e190ef76",
       "distribution_change": null
     },
     {
