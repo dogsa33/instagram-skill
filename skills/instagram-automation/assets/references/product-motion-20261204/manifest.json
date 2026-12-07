@@ -1,0 +1,58 @@
+[
+  {
+    "product": "oven",
+    "key": "door-open",
+    "file": "oven-door-open.mp4",
+    "originalName": "골드오븐 문열기.mp4",
+    "sha256": "0f29050d3eeb846e1fee0862b2b4ee75177764775f837fceda34f770e8af3304"
+  },
+  {
+    "product": "oven",
+    "key": "tray-in",
+    "file": "oven-tray-in.mp4",
+    "originalName": "골드오븐 트레이 넣기.mp4",
+    "sha256": "5c718e1b1c8e55d6ac69ec525fe9d45488586698429d6c66aa8b26f8f2ec6569"
+  },
+  {
+    "product": "oven",
+    "key": "tray-out",
+    "file": "oven-tray-out.mp4",
+    "originalName": "골드오븐 트레이 꺼내기.mp4",
+    "sha256": "d56eecd75f319f1023011032b94b4cda8819b8fb5e10bbc90bc90d70af4773d1"
+  },
+  {
+    "product": "oven",
+    "key": "door-close",
+    "file": "oven-door-close.mp4",
+    "originalName": "골드오븐 문닫기.mp4",
+    "sha256": "0d1801b25fbf2c98a994e6dca30d671936f01c7306053b28762b7fabd98a575f"
+  },
+  {
+    "product": "proofer",
+    "key": "tray-in",
+    "file": "proofer-tray-in.mp4",
+    "originalName": "골드발효기 트레이 넣기.mp4",
+    "sha256": "a9388c20e735279961878c6de1024570503f105c7ff3a7e2958fd3dcc7614aa3"
+  },
+  {
+    "product": "proofer",
+    "key": "door-close",
+    "file": "proofer-door-close.mp4",
+    "originalName": "골드발효기 문닫기.mp4",
+    "sha256": "eaa1995465c7679d1bf1cd7febde39d21195a55d402f45b9665edd3ee36ffba7"
+  },
+  {
+    "product": "proofer",
+    "key": "door-close-by-hand",
+    "file": "proofer-door-close-by-hand.mp4",
+    "originalName": "골드발효기 손으로 문닫기.mp4",
+    "sha256": "8040d3a93d4fe68bf1f459ba7f5474a55051eeec90be61f2d202f2030282d92b"
+  },
+  {
+    "product": "proofer",
+    "key": "tray-photo",
+    "file": "proofer-tray-photo.jpg",
+    "originalName": "골드발효기 트레이.jpg",
+    "sha256": "257f345857417f658c5a3460b80d90d3c9ff369a59872d438c33912ef84ff962"
+  }
+]

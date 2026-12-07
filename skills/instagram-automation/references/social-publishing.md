@@ -1,6 +1,6 @@
 # 채널 분담과 게시 절차
 
-2026-12-02 (Asia/Seoul) 사용자가 확정하고 실제 게시까지 확인한 경로다. 계정명은 대상을 찾는 기준이고 계정 ID·권한·연결 상태·요금 한도는 실행 시 현재 도구에서 다시 확인한다. 저장된 링크와 과거 승인만으로 새 게시를 시작하지 않는다.
+2026-12-07 카드뉴스 두 채널 게시까지 확인한 경로다. 계정명은 대상을 찾는 기준이며 계정 ID·권한·연결 상태·요금 한도는 실행 시 현재 도구에서 확인한다. 저장된 링크와 과거 승인만으로 새 게시를 시작하지 않는다.
 
 ## 채널과 서비스
 
@@ -55,4 +55,16 @@ Skill 문서 저장은 실행 가능한 제작·게시 지침을 보존하는 �
 - WoopSocial Threads 영상: https://www.threads.com/@unoxmall/post/Dgb0gTKM6oR
 - WoopSocial Threads 이미지 10장: https://www.threads.com/@unoxmall/post/Dgb0y91lQL5
 
+2026-12-07 최신 완료 사례:
+
+- 미리캔버스 한 문장 카드뉴스 10장: Instagram https://www.instagram.com/p/DgoSBu0Gkyk/ 와 Threads https://www.threads.com/@unoxmall/post/DgoSEeeGkA3 에 같은 순서·캡션으로 게시했다. 두 채널의 PUBLISHED와 실제 URL을 확인했으며 Instagram AI 표시는 끔이었다. [보관 참고본](carousel-production.md)을 사용한다.
+- 같은 주제의 최종 아이콘 적용 영상: Instagram Trial https://www.instagram.com/reel/DgoMEHeCDk_/ , YouTube https://www.youtube.com/shorts/LLOTPC5ghg8 , Threads https://www.threads.com/@unoxmall/post/DgoMzUXTNoz . 일반 릴스도 게시됐다고 이 기록만으로 추정하지 않는다.
+- 로컬 사진은 실제 바이트 전송 후 업로드 세션을 완료해 READY를 확인했고, 각 플랫폼의 이미지 10장 순서를 대조했다. 재개 요청에서는 기존 세션·READY 미디어·parent post 상태를 먼저 복구하고 중복 업로드·게시를 피한다.
+
 기존 [카드뉴스 참고본](carousel-production.md)과 [운영 루프](content-cycle.md)의 제작·디자인·제품 보존 기준은 그대로 적용한다. 게시 경로를 바꾼다고 원본 비율·전문 자막·따뜻한 포인트색·Hyuk·문장 단위 컷·흰색 로고 엔딩을 변경하지 않는다.
+
+## 일반 릴스와 Trial 운영 선호
+
+사용자가 확정한 Instagram 기본 운영은 동일한 최종 영상과 동일한 질문형 대표이미지를 일반 릴스와 Trial에 각각 게시하는 방식이다. 실제 최종본의 게시 승인 범위와 현재 도구·계정의 Trial 자격 및 설정 필드를 확인한다. 특정 모드만 지시하면 그 지시를 우선하고, Trial이 지원되지 않으면 불가한 항목을 알리며 이를 두 번째 일반 릴스로 대체하지 않는다. 같은 요청을 재실행하기 전 일반·Trial 각각의 게시 상태를 확인한다. 이 선호는 별도 후킹 변형의 유료 제작이나 이번 재제작 영상의 게시 승인이 아니다.
+
+캡션은 대상과 고민이 보이는 첫 질문, 짧은 핵심 설명과 판매처 안내, 필요한 출처 이름만 간결하게 구성한다. 출처 URL·자료 목록·불필요한 조건을 길게 나열하지 않고 관련 범용 태그와 우리 브랜드·제품 태그를 섞는다. YouTube 설명은 승인된 Instagram 설명·해시태그에 “구독과 좋아요는 영상 제작에 큰 힘이 됩니다.”만 짧게 덧붙인다.

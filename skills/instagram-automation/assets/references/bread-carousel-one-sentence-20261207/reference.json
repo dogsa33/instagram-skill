@@ -1,0 +1,31 @@
+{
+  "approved": "2026-12-07",
+  "pageCount": 10,
+  "size": [
+    1080,
+    1350
+  ],
+  "layout": "One sentence per content page over full background photographs; final page logos only",
+  "font": "Black Han Sans",
+  "colors": [
+    "#FAF8F3",
+    "#FFD34E"
+  ],
+  "published": [
+    {
+      "platform": "THREADS",
+      "status": "PUBLISHED",
+      "url": "https://www.threads.com/@unoxmall/post/DgoSEeeGkA3",
+      "publishedAt": "2026-12-07T01:47:57Z",
+      "imageCount": 10
+    },
+    {
+      "platform": "INSTAGRAM",
+      "status": "PUBLISHED",
+      "url": "https://www.instagram.com/p/DgoSBu0Gkyk/",
+      "publishedAt": "2026-12-07T01:46:38Z",
+      "isAiGeneratedContent": false,
+      "imageCount": 10
+    }
+  ]
+}

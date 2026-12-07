@@ -1,0 +1,63 @@
+{
+  "scope": "Approved still selection, cover and reused ending assets; not approval of previous video motion or audio.",
+  "items": [
+    {
+      "id": "B04",
+      "file": "B04.png",
+      "sha256": "660ad74bdc16ce637653a4a50b5508a29cba7b3c29317b6669575cbe85180870",
+      "approval": "selected_still_only"
+    },
+    {
+      "id": "B02",
+      "file": "B02.png",
+      "sha256": "6093b3ebc06f69a11acb6e4630b695cf523b7e5fc18fcd388437928f98afb809",
+      "approval": "selected_still_only"
+    },
+    {
+      "id": "A05",
+      "file": "A05.png",
+      "sha256": "7809ab678eca8f7c307a835938cc71373968ca5294f8e50c3fc83831b414202c",
+      "approval": "selected_still_only"
+    },
+    {
+      "id": "A13",
+      "file": "A13.png",
+      "sha256": "2af7131ec4a9bcd34a0b56e8c3b671fa45d2b0d8ab910a141cd3c8c760e7fa0e",
+      "approval": "selected_still_only"
+    },
+    {
+      "id": "A08",
+      "file": "A08.png",
+      "sha256": "5c88f635f2465fc82c140fd0632db735f44a0ac97131f3618ca7f98efeafd4d8",
+      "approval": "selected_still_only"
+    },
+    {
+      "id": "A09",
+      "file": "A09.png",
+      "sha256": "ec44deb6eda1bb90190cbcbde0db0f7dc87d08cd1de36cf0a6952316c4f8d7f4",
+      "approval": "selected_still_only"
+    },
+    {
+      "id": "A15",
+      "file": "A15.png",
+      "sha256": "971e5603f7417543ae332bc0d43939d486e7fdd0b59118b03f8f414c5cd654b9",
+      "approval": "selected_still_only"
+    },
+    {
+      "file": "approved-cover-B04.jpg",
+      "sha256": "c7900dab2be8aa058da6b55a3dd1a17a6f6bd1903bc02cb8f58254dd8c33e931"
+    },
+    {
+      "file": "cta-dough-source.png",
+      "sha256": "ea56bea7ad1fae93896e77b7786be3b88d6f8a298daaae976d3c499d20187afc"
+    },
+    {
+      "file": "white-brand-ending.png",
+      "sha256": "ecfc0d8afc65062b74b92feb19db3d83b55c9840ab40039dea213edb907db021"
+    },
+    {
+      "file": "example-script-ko.txt",
+      "sha256": "d64dd83f7f53f9a6103b87a4de09092dd2170efa508303a52b8576bf693c971c"
+    }
+  ]
+}

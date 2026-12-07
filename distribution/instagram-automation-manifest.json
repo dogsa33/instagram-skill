@@ -1,15 +1,15 @@
 {
   "skill": "instagram-automation",
-  "snapshot_date": "2026-12-04",
-  "source": "Active Codex-installed skill; private machine paths omitted.",
-  "file_count": 45,
-  "total_bytes": 49447119,
+  "snapshot_date": "2026-12-07",
+  "source": "Active Codex-installed skill; private machine paths and account-specific editor links omitted.",
+  "file_count": 97,
+  "total_bytes": 113386351,
   "files": [
     {
       "path": "SKILL.md",
-      "bytes": 28808,
-      "sha256": "9979771a9f7c9db9ab76fe9ebd450c79464a235b6363d42bcc758486df60d853",
-      "source_sha256": "9979771a9f7c9db9ab76fe9ebd450c79464a235b6363d42bcc758486df60d853",
+      "bytes": 31022,
+      "sha256": "c5221463f37b325a8fb4ec7942f3d2c1964c53df37ffdf07110f70686bb4a35c",
+      "source_sha256": "c5221463f37b325a8fb4ec7942f3d2c1964c53df37ffdf07110f70686bb4a35c",
       "distribution_change": null
     },
     {
@@ -132,6 +132,237 @@
       "distribution_change": null
     },
     {
+      "path": "assets/references/bread-carousel-one-sentence-20261207/caption.txt",
+      "bytes": 392,
+      "sha256": "7647bb661d4b84cbc957e3bf91727963b596e93d89c413e2c84e4d607e6de382",
+      "source_sha256": "7647bb661d4b84cbc957e3bf91727963b596e93d89c413e2c84e4d607e6de382",
+      "distribution_change": null
+    },
+    {
+      "path": "assets/references/bread-carousel-one-sentence-20261207/cards-text.json",
+      "bytes": 1102,
+      "sha256": "fa940bdf8336cb96bb71e8db4bb1f55640daaa6f37b15f827dffe3482a37140a",
+      "source_sha256": "fa940bdf8336cb96bb71e8db4bb1f55640daaa6f37b15f827dffe3482a37140a",
+      "distribution_change": null
+    },
+    {
+      "path": "assets/references/bread-carousel-one-sentence-20261207/preview.jpg",
+      "bytes": 408579,
+      "sha256": "1961ae787386ffc2c329d527a77bea7cce91311d8afc7b78a778ab5688476858",
+      "source_sha256": "1961ae787386ffc2c329d527a77bea7cce91311d8afc7b78a778ab5688476858",
+      "distribution_change": null
+    },
+    {
+      "path": "assets/references/bread-carousel-one-sentence-20261207/reference.json",
+      "bytes": 756,
+      "sha256": "2120e50f7e1bb5a6f9ca2c48029226c5a66d3ce708fb5943b4efa45d4a7af3c2",
+      "source_sha256": "4b5379dee45454bc54163189a72282d21f15b828889de75092dad9fe80a7b6eb",
+      "distribution_change": "Removed account-specific editor link; reference images and public posts preserved."
+    },
+    {
+      "path": "assets/references/bread-carousel-one-sentence-20261207/slide-01.jpg",
+      "bytes": 591160,
+      "sha256": "d57ca6a9ee8cb07f077e26b01ec05851225a0466c846bb601a1de33739f2818a",
+      "source_sha256": "d57ca6a9ee8cb07f077e26b01ec05851225a0466c846bb601a1de33739f2818a",
+      "distribution_change": null
+    },
+    {
+      "path": "assets/references/bread-carousel-one-sentence-20261207/slide-02.jpg",
+      "bytes": 556333,
+      "sha256": "051a944485cb575ebc59af1a27d834acd0f03dbe5c3269b494c91516fc427375",
+      "source_sha256": "051a944485cb575ebc59af1a27d834acd0f03dbe5c3269b494c91516fc427375",
+      "distribution_change": null
+    },
+    {
+      "path": "assets/references/bread-carousel-one-sentence-20261207/slide-03.jpg",
+      "bytes": 585384,
+      "sha256": "ff16550c76ca017a8ea4879d8afec8c111595ae8c0215f2aba17d1a6c4d784cb",
+      "source_sha256": "ff16550c76ca017a8ea4879d8afec8c111595ae8c0215f2aba17d1a6c4d784cb",
+      "distribution_change": null
+    },
+    {
+      "path": "assets/references/bread-carousel-one-sentence-20261207/slide-04.jpg",
+      "bytes": 487704,
+      "sha256": "5f2ba46d9a6899f95bea8e6cb163031e894f2f04d785c5b49970d04cbac25900",
+      "source_sha256": "5f2ba46d9a6899f95bea8e6cb163031e894f2f04d785c5b49970d04cbac25900",
+      "distribution_change": null
+    },
+    {
+      "path": "assets/references/bread-carousel-one-sentence-20261207/slide-05.jpg",
+      "bytes": 538565,
+      "sha256": "4c559d67099c7cd79a0b514fb61bf6b677ff6ac2241d839c8d67866d4efe1780",
+      "source_sha256": "4c559d67099c7cd79a0b514fb61bf6b677ff6ac2241d839c8d67866d4efe1780",
+      "distribution_change": null
+    },
+    {
+      "path": "assets/references/bread-carousel-one-sentence-20261207/slide-06.jpg",
+      "bytes": 439200,
+      "sha256": "3480c4fc7ba3d9dc756f15b46d9163101248eab70893a74bd46f8e28afa806bd",
+      "source_sha256": "3480c4fc7ba3d9dc756f15b46d9163101248eab70893a74bd46f8e28afa806bd",
+      "distribution_change": null
+    },
+    {
+      "path": "assets/references/bread-carousel-one-sentence-20261207/slide-07.jpg",
+      "bytes": 438550,
+      "sha256": "fc1eeedafe5a2b8d8e89969ce12e475316043829c7534df63c88b52da044eb46",
+      "source_sha256": "fc1eeedafe5a2b8d8e89969ce12e475316043829c7534df63c88b52da044eb46",
+      "distribution_change": null
+    },
+    {
+      "path": "assets/references/bread-carousel-one-sentence-20261207/slide-08.jpg",
+      "bytes": 496732,
+      "sha256": "b724348fd4452d3810ae0d55297273f1af96e6984fcff5ddab5f49488cd881ab",
+      "source_sha256": "b724348fd4452d3810ae0d55297273f1af96e6984fcff5ddab5f49488cd881ab",
+      "distribution_change": null
+    },
+    {
+      "path": "assets/references/bread-carousel-one-sentence-20261207/slide-09.jpg",
+      "bytes": 564377,
+      "sha256": "815c3938d2c1fcf5d06d5664f89ee2590fb639a484ea95019018cbf65175cd2c",
+      "source_sha256": "815c3938d2c1fcf5d06d5664f89ee2590fb639a484ea95019018cbf65175cd2c",
+      "distribution_change": null
+    },
+    {
+      "path": "assets/references/bread-carousel-one-sentence-20261207/slide-10.jpg",
+      "bytes": 79001,
+      "sha256": "c90a10db00fe523d435185ea267a8411b51454983019936506543d2cc8c79544",
+      "source_sha256": "c90a10db00fe523d435185ea267a8411b51454983019936506543d2cc8c79544",
+      "distribution_change": null
+    },
+    {
+      "path": "assets/references/bread-doneness-approved-stills/A05.png",
+      "bytes": 1506073,
+      "sha256": "7809ab678eca8f7c307a835938cc71373968ca5294f8e50c3fc83831b414202c",
+      "source_sha256": "7809ab678eca8f7c307a835938cc71373968ca5294f8e50c3fc83831b414202c",
+      "distribution_change": null
+    },
+    {
+      "path": "assets/references/bread-doneness-approved-stills/A08.png",
+      "bytes": 1691598,
+      "sha256": "5c88f635f2465fc82c140fd0632db735f44a0ac97131f3618ca7f98efeafd4d8",
+      "source_sha256": "5c88f635f2465fc82c140fd0632db735f44a0ac97131f3618ca7f98efeafd4d8",
+      "distribution_change": null
+    },
+    {
+      "path": "assets/references/bread-doneness-approved-stills/A09.png",
+      "bytes": 1534437,
+      "sha256": "ec44deb6eda1bb90190cbcbde0db0f7dc87d08cd1de36cf0a6952316c4f8d7f4",
+      "source_sha256": "ec44deb6eda1bb90190cbcbde0db0f7dc87d08cd1de36cf0a6952316c4f8d7f4",
+      "distribution_change": null
+    },
+    {
+      "path": "assets/references/bread-doneness-approved-stills/A13.png",
+      "bytes": 1537156,
+      "sha256": "2af7131ec4a9bcd34a0b56e8c3b671fa45d2b0d8ab910a141cd3c8c760e7fa0e",
+      "source_sha256": "2af7131ec4a9bcd34a0b56e8c3b671fa45d2b0d8ab910a141cd3c8c760e7fa0e",
+      "distribution_change": null
+    },
+    {
+      "path": "assets/references/bread-doneness-approved-stills/A15.png",
+      "bytes": 1663325,
+      "sha256": "971e5603f7417543ae332bc0d43939d486e7fdd0b59118b03f8f414c5cd654b9",
+      "source_sha256": "971e5603f7417543ae332bc0d43939d486e7fdd0b59118b03f8f414c5cd654b9",
+      "distribution_change": null
+    },
+    {
+      "path": "assets/references/bread-doneness-approved-stills/B02.png",
+      "bytes": 1479812,
+      "sha256": "6093b3ebc06f69a11acb6e4630b695cf523b7e5fc18fcd388437928f98afb809",
+      "source_sha256": "6093b3ebc06f69a11acb6e4630b695cf523b7e5fc18fcd388437928f98afb809",
+      "distribution_change": null
+    },
+    {
+      "path": "assets/references/bread-doneness-approved-stills/B04.png",
+      "bytes": 1944406,
+      "sha256": "660ad74bdc16ce637653a4a50b5508a29cba7b3c29317b6669575cbe85180870",
+      "source_sha256": "660ad74bdc16ce637653a4a50b5508a29cba7b3c29317b6669575cbe85180870",
+      "distribution_change": null
+    },
+    {
+      "path": "assets/references/bread-doneness-approved-stills/approved-cover-B04.jpg",
+      "bytes": 662308,
+      "sha256": "c7900dab2be8aa058da6b55a3dd1a17a6f6bd1903bc02cb8f58254dd8c33e931",
+      "source_sha256": "c7900dab2be8aa058da6b55a3dd1a17a6f6bd1903bc02cb8f58254dd8c33e931",
+      "distribution_change": null
+    },
+    {
+      "path": "assets/references/bread-doneness-approved-stills/cta-dough-source.png",
+      "bytes": 1377101,
+      "sha256": "ea56bea7ad1fae93896e77b7786be3b88d6f8a298daaae976d3c499d20187afc",
+      "source_sha256": "ea56bea7ad1fae93896e77b7786be3b88d6f8a298daaae976d3c499d20187afc",
+      "distribution_change": null
+    },
+    {
+      "path": "assets/references/bread-doneness-approved-stills/example-script-ko.txt",
+      "bytes": 1084,
+      "sha256": "d64dd83f7f53f9a6103b87a4de09092dd2170efa508303a52b8576bf693c971c",
+      "source_sha256": "d64dd83f7f53f9a6103b87a4de09092dd2170efa508303a52b8576bf693c971c",
+      "distribution_change": null
+    },
+    {
+      "path": "assets/references/bread-doneness-approved-stills/manifest.json",
+      "bytes": 2009,
+      "sha256": "42df3e6ca5b58916bcc35f8de463f97869a2e8f0e3af12fd9477162993f8243a",
+      "source_sha256": "42df3e6ca5b58916bcc35f8de463f97869a2e8f0e3af12fd9477162993f8243a",
+      "distribution_change": null
+    },
+    {
+      "path": "assets/references/bread-doneness-approved-stills/white-brand-ending.png",
+      "bytes": 33483,
+      "sha256": "ecfc0d8afc65062b74b92feb19db3d83b55c9840ab40039dea213edb907db021",
+      "source_sha256": "ecfc0d8afc65062b74b92feb19db3d83b55c9840ab40039dea213edb907db021",
+      "distribution_change": null
+    },
+    {
+      "path": "assets/references/bread-reel-icons-20261207/cover.jpg",
+      "bytes": 662308,
+      "sha256": "c7900dab2be8aa058da6b55a3dd1a17a6f6bd1903bc02cb8f58254dd8c33e931",
+      "source_sha256": "c7900dab2be8aa058da6b55a3dd1a17a6f6bd1903bc02cb8f58254dd8c33e931",
+      "distribution_change": null
+    },
+    {
+      "path": "assets/references/bread-reel-icons-20261207/final.mp4",
+      "bytes": 31829057,
+      "sha256": "b9dd7760864decf183ef7d3d0cc24ac484094619e71b24bb521c13bc72af551c",
+      "source_sha256": "b9dd7760864decf183ef7d3d0cc24ac484094619e71b24bb521c13bc72af551c",
+      "distribution_change": null
+    },
+    {
+      "path": "assets/references/bread-reel-icons-20261207/price-tag.jpg",
+      "bytes": 27366,
+      "sha256": "f094c69224c26067b17bdc1a0ef965ef86381416e485a8060dddbfaf065c631e",
+      "source_sha256": "f094c69224c26067b17bdc1a0ef965ef86381416e485a8060dddbfaf065c631e",
+      "distribution_change": null
+    },
+    {
+      "path": "assets/references/bread-reel-icons-20261207/reference.json",
+      "bytes": 545,
+      "sha256": "049193c342dfe45057293563fd26ce835a125f5127a43da2f32357956e8cd6d6",
+      "source_sha256": "049193c342dfe45057293563fd26ce835a125f5127a43da2f32357956e8cd6d6",
+      "distribution_change": null
+    },
+    {
+      "path": "assets/references/bread-reel-icons-20261207/script-ko.txt",
+      "bytes": 1084,
+      "sha256": "d64dd83f7f53f9a6103b87a4de09092dd2170efa508303a52b8576bf693c971c",
+      "source_sha256": "d64dd83f7f53f9a6103b87a4de09092dd2170efa508303a52b8576bf693c971c",
+      "distribution_change": null
+    },
+    {
+      "path": "assets/references/bread-reel-icons-20261207/temperature.jpg",
+      "bytes": 100215,
+      "sha256": "9295d8a1857a5131b365c5f9db0696f87da253d33819d04b05c0b74368471233",
+      "source_sha256": "9295d8a1857a5131b365c5f9db0696f87da253d33819d04b05c0b74368471233",
+      "distribution_change": null
+    },
+    {
+      "path": "assets/references/bread-reel-icons-20261207/timing-plan.json",
+      "bytes": 3024,
+      "sha256": "57dc69f40cf53974f0e5bceb9c22413c36dfb44ef98927382e004ad6dd2576a6",
+      "source_sha256": "b3cf7750f06669fc6efbcb3f31d9cffa1f957fc6db528064ef96a25c2d7c1886",
+      "distribution_change": "Removed private workstation paths from historical timing plan; durations and scene IDs preserved."
+    },
+    {
       "path": "assets/references/fermentation-carousel-v4/caption.txt",
       "bytes": 300,
       "sha256": "01695d6f6b0068f74836fdfa13302a89616d7c6c54fd78f8ab91b5044735bdcf",
@@ -164,7 +395,7 @@
       "bytes": 1863,
       "sha256": "5661efbf4a399764efbe5ddce44ef66611aa7e5659a428407f5105bfd4e83f55",
       "source_sha256": "fea737ccd6f1144c577ed17f873d5911613f5bf32e142b4d226e9caf7533d48c",
-      "distribution_change": "Removed Canva editor link; bundled editable source preserved."
+      "distribution_change": "Removed account-specific editor link; reference images and public posts preserved."
     },
     {
       "path": "assets/references/fermentation-carousel-v4/slide-01.jpg",
@@ -237,38 +468,171 @@
       "distribution_change": null
     },
     {
+      "path": "assets/references/product-motion-20261204/manifest.json",
+      "bytes": 1911,
+      "sha256": "19d5365bc4e11f6ebee3de230d56134f64ee49864db3d775a06721706be69cb0",
+      "source_sha256": "19d5365bc4e11f6ebee3de230d56134f64ee49864db3d775a06721706be69cb0",
+      "distribution_change": null
+    },
+    {
+      "path": "assets/references/product-motion-20261204/oven-door-close-contact.jpg",
+      "bytes": 223157,
+      "sha256": "eef9141b48e8e3a80d3b78a984d7bad189cbb45c1184bcd88564d23402c078f1",
+      "source_sha256": "eef9141b48e8e3a80d3b78a984d7bad189cbb45c1184bcd88564d23402c078f1",
+      "distribution_change": null
+    },
+    {
+      "path": "assets/references/product-motion-20261204/oven-door-close.mp4",
+      "bytes": 793647,
+      "sha256": "0d1801b25fbf2c98a994e6dca30d671936f01c7306053b28762b7fabd98a575f",
+      "source_sha256": "0d1801b25fbf2c98a994e6dca30d671936f01c7306053b28762b7fabd98a575f",
+      "distribution_change": null
+    },
+    {
+      "path": "assets/references/product-motion-20261204/oven-door-open-contact.jpg",
+      "bytes": 241585,
+      "sha256": "6fa96d83f135ca3d3753c7214529ee7a59a87d7a03ae9bdd47533c5e577472d8",
+      "source_sha256": "6fa96d83f135ca3d3753c7214529ee7a59a87d7a03ae9bdd47533c5e577472d8",
+      "distribution_change": null
+    },
+    {
+      "path": "assets/references/product-motion-20261204/oven-door-open.mp4",
+      "bytes": 1117847,
+      "sha256": "0f29050d3eeb846e1fee0862b2b4ee75177764775f837fceda34f770e8af3304",
+      "source_sha256": "0f29050d3eeb846e1fee0862b2b4ee75177764775f837fceda34f770e8af3304",
+      "distribution_change": null
+    },
+    {
+      "path": "assets/references/product-motion-20261204/oven-tray-in-contact.jpg",
+      "bytes": 265682,
+      "sha256": "70485e5e78a8c2fedee42b0a09eb5eed4a4154116ff8bd6301b7aa9f686812cb",
+      "source_sha256": "70485e5e78a8c2fedee42b0a09eb5eed4a4154116ff8bd6301b7aa9f686812cb",
+      "distribution_change": null
+    },
+    {
+      "path": "assets/references/product-motion-20261204/oven-tray-in.mp4",
+      "bytes": 5539955,
+      "sha256": "5c718e1b1c8e55d6ac69ec525fe9d45488586698429d6c66aa8b26f8f2ec6569",
+      "source_sha256": "5c718e1b1c8e55d6ac69ec525fe9d45488586698429d6c66aa8b26f8f2ec6569",
+      "distribution_change": null
+    },
+    {
+      "path": "assets/references/product-motion-20261204/oven-tray-out-contact.jpg",
+      "bytes": 258525,
+      "sha256": "d2aca58136321385b06c516d65f1810d6303c13a2c58d649b7855b9743cdb573",
+      "source_sha256": "d2aca58136321385b06c516d65f1810d6303c13a2c58d649b7855b9743cdb573",
+      "distribution_change": null
+    },
+    {
+      "path": "assets/references/product-motion-20261204/oven-tray-out.mp4",
+      "bytes": 1085176,
+      "sha256": "d56eecd75f319f1023011032b94b4cda8819b8fb5e10bbc90bc90d70af4773d1",
+      "source_sha256": "d56eecd75f319f1023011032b94b4cda8819b8fb5e10bbc90bc90d70af4773d1",
+      "distribution_change": null
+    },
+    {
+      "path": "assets/references/product-motion-20261204/proofer-door-close-by-hand-contact.jpg",
+      "bytes": 232257,
+      "sha256": "e947a1648be93f10cfef098b92c718e5559096fa9ffe18c37a535f74e1f689b3",
+      "source_sha256": "e947a1648be93f10cfef098b92c718e5559096fa9ffe18c37a535f74e1f689b3",
+      "distribution_change": null
+    },
+    {
+      "path": "assets/references/product-motion-20261204/proofer-door-close-by-hand.mp4",
+      "bytes": 650682,
+      "sha256": "8040d3a93d4fe68bf1f459ba7f5474a55051eeec90be61f2d202f2030282d92b",
+      "source_sha256": "8040d3a93d4fe68bf1f459ba7f5474a55051eeec90be61f2d202f2030282d92b",
+      "distribution_change": null
+    },
+    {
+      "path": "assets/references/product-motion-20261204/proofer-door-close-contact.jpg",
+      "bytes": 234623,
+      "sha256": "6aa7d8cd9d1881c81d2e11d92f1e643724e353cb16f1b2bde85ceacb14ad579b",
+      "source_sha256": "6aa7d8cd9d1881c81d2e11d92f1e643724e353cb16f1b2bde85ceacb14ad579b",
+      "distribution_change": null
+    },
+    {
+      "path": "assets/references/product-motion-20261204/proofer-door-close.mp4",
+      "bytes": 831232,
+      "sha256": "eaa1995465c7679d1bf1cd7febde39d21195a55d402f45b9665edd3ee36ffba7",
+      "source_sha256": "eaa1995465c7679d1bf1cd7febde39d21195a55d402f45b9665edd3ee36ffba7",
+      "distribution_change": null
+    },
+    {
+      "path": "assets/references/product-motion-20261204/proofer-tray-in-contact.jpg",
+      "bytes": 223806,
+      "sha256": "209035b5690c54143b04ea5e6ff1856be2d1f769a490e1ee17e54b9bc06580eb",
+      "source_sha256": "209035b5690c54143b04ea5e6ff1856be2d1f769a490e1ee17e54b9bc06580eb",
+      "distribution_change": null
+    },
+    {
+      "path": "assets/references/product-motion-20261204/proofer-tray-in.mp4",
+      "bytes": 509773,
+      "sha256": "a9388c20e735279961878c6de1024570503f105c7ff3a7e2958fd3dcc7614aa3",
+      "source_sha256": "a9388c20e735279961878c6de1024570503f105c7ff3a7e2958fd3dcc7614aa3",
+      "distribution_change": null
+    },
+    {
+      "path": "assets/references/product-motion-20261204/proofer-tray-photo.jpg",
+      "bytes": 465757,
+      "sha256": "257f345857417f658c5a3460b80d90d3c9ff369a59872d438c33912ef84ff962",
+      "source_sha256": "257f345857417f658c5a3460b80d90d3c9ff369a59872d438c33912ef84ff962",
+      "distribution_change": null
+    },
+    {
+      "path": "references/approved-current-assets.md",
+      "bytes": 4362,
+      "sha256": "b6f8b5f6c2d963e6995f22ee2d62f526e66014dd851de421ec6760cb1a909568",
+      "source_sha256": "b6f8b5f6c2d963e6995f22ee2d62f526e66014dd851de421ec6760cb1a909568",
+      "distribution_change": null
+    },
+    {
       "path": "references/carousel-production.md",
-      "bytes": 17026,
-      "sha256": "13c9e8419f7bb6049e19101e7414d9587bf335391d1481b38133970ed4aded6d",
-      "source_sha256": "5d66155aa79eb80bc32097d845fc86f13bb4e316108a720272b68514c4ec6a54",
-      "distribution_change": "Removed Canva editor link; bundled editable source preserved."
+      "bytes": 11522,
+      "sha256": "b492f296ccfa7bd9496ee18ac5502155c6bb8af6e3ba0d067d4602bef46045f5",
+      "source_sha256": "a35aca16bb70227884099142ab9baf9505e9235ab5fedddd9b603610ee1bb175",
+      "distribution_change": "Removed account-specific MiriCanvas editor link; portable assets and public posts preserved."
     },
     {
       "path": "references/content-cycle.md",
-      "bytes": 18978,
-      "sha256": "a56bba380f2e6cfebfd36780e3b6dda24ae078bbbd7db1bd7753747656c22d30",
-      "source_sha256": "a56bba380f2e6cfebfd36780e3b6dda24ae078bbbd7db1bd7753747656c22d30",
+      "bytes": 21163,
+      "sha256": "ab2429ee6a0c543c8e4bfce11105550b2f2ad684a3f95d33414bd8b11dd80ce3",
+      "source_sha256": "ab2429ee6a0c543c8e4bfce11105550b2f2ad684a3f95d33414bd8b11dd80ce3",
       "distribution_change": null
     },
     {
       "path": "references/image-production.md",
-      "bytes": 17024,
-      "sha256": "f8ac214240bd0f5a53b15f3f63b375ab015b4c99b47b85e527912d5f09f58b26",
-      "source_sha256": "f8ac214240bd0f5a53b15f3f63b375ab015b4c99b47b85e527912d5f09f58b26",
+      "bytes": 19050,
+      "sha256": "c31291527f6f921c6d666052962b527d07eacb3415b1f03ca41bf290aa10e1f8",
+      "source_sha256": "c31291527f6f921c6d666052962b527d07eacb3415b1f03ca41bf290aa10e1f8",
       "distribution_change": null
     },
     {
       "path": "references/korean-ad-typography.md",
-      "bytes": 16330,
-      "sha256": "0550d532b32c4e134ee525fc07c3ebc6016b56264ea658afe862724b04211617",
-      "source_sha256": "0550d532b32c4e134ee525fc07c3ebc6016b56264ea658afe862724b04211617",
+      "bytes": 18856,
+      "sha256": "a98e879c1a4ca1106f20f81a871f98bb439d9692c5e5cb3d8f42f269b4f28435",
+      "source_sha256": "a98e879c1a4ca1106f20f81a871f98bb439d9692c5e5cb3d8f42f269b4f28435",
       "distribution_change": null
     },
     {
       "path": "references/plugin-capabilities.md",
-      "bytes": 14487,
-      "sha256": "b69e3aad9b8e7f618e0ba8e4427c518059c467659c4016f823e8b58d800e88ab",
-      "source_sha256": "b69e3aad9b8e7f618e0ba8e4427c518059c467659c4016f823e8b58d800e88ab",
+      "bytes": 15117,
+      "sha256": "68aa3bca0a415da07c777020049bc5b822461f10f3247b86e628a3133500fb1b",
+      "source_sha256": "68aa3bca0a415da07c777020049bc5b822461f10f3247b86e628a3133500fb1b",
+      "distribution_change": null
+    },
+    {
+      "path": "references/product-motion-references.md",
+      "bytes": 4439,
+      "sha256": "e6225da5f0317c103f8adec8af56ac4055d292dc06017efbe9ac4f5480023582",
+      "source_sha256": "e6225da5f0317c103f8adec8af56ac4055d292dc06017efbe9ac4f5480023582",
+      "distribution_change": null
+    },
+    {
+      "path": "references/production-timing.md",
+      "bytes": 3983,
+      "sha256": "71204ca1b9741910167730be10e5248b72f45fa2989e07a991c0149e38b6670e",
+      "source_sha256": "71204ca1b9741910167730be10e5248b72f45fa2989e07a991c0149e38b6670e",
       "distribution_change": null
     },
     {
@@ -308,16 +672,16 @@
     },
     {
       "path": "references/reels-operations.md",
-      "bytes": 22212,
-      "sha256": "615fb25fb9e4c606590d487f4371e57a58f5d80fb87d847846bb7f7f4515c8c6",
-      "source_sha256": "615fb25fb9e4c606590d487f4371e57a58f5d80fb87d847846bb7f7f4515c8c6",
+      "bytes": 22595,
+      "sha256": "bca21ef9660d25a97a8516dbf550d33e85064cfd059e5515542971d762cf055c",
+      "source_sha256": "bca21ef9660d25a97a8516dbf550d33e85064cfd059e5515542971d762cf055c",
       "distribution_change": null
     },
     {
       "path": "references/social-publishing.md",
-      "bytes": 8947,
-      "sha256": "523617765724f46707a2b0a0a09b122825b640f2de3e361135c3c79129d57ab6",
-      "source_sha256": "523617765724f46707a2b0a0a09b122825b640f2de3e361135c3c79129d57ab6",
+      "bytes": 11094,
+      "sha256": "a4b4939e2ab0f1b734442419223597bdf1421fcb2cd30af697501402a9689d63",
+      "source_sha256": "a4b4939e2ab0f1b734442419223597bdf1421fcb2cd30af697501402a9689d63",
       "distribution_change": null
     }
   ]

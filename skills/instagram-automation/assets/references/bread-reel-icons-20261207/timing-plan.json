@@ -1,0 +1,109 @@
+{
+  "status": "audio_repaired_motion_quotes_pending",
+  "request": "선택 씬 유지, 기존 발효 릴스처럼 어둡고 흐릿한 반죽 배경 구매 안내 후 흰 브랜드 로고 엔딩. 각본은 현재 그대로.",
+  "duration": 60.9,
+  "scenes": [
+    {
+      "n": 1,
+      "id": "B04",
+      "start": 0,
+      "end": 5.033333333333333,
+      "generation_seconds": 6,
+      "required_seconds": 5.033333,
+      "regenerate": true
+    },
+    {
+      "n": 2,
+      "id": "B02",
+      "start": 5.033333333333333,
+      "end": 8.466666666666667,
+      "generation_seconds": 4,
+      "required_seconds": 3.433333,
+      "regenerate": true
+    },
+    {
+      "n": 3,
+      "id": "A05",
+      "start": 8.466666666666667,
+      "end": 15.366666666666667,
+      "generation_seconds": 8,
+      "required_seconds": 6.9,
+      "regenerate": true
+    },
+    {
+      "n": 4,
+      "id": "A13",
+      "start": 15.366666666666667,
+      "end": 21.833333333333336,
+      "generation_seconds": 7,
+      "required_seconds": 6.466667,
+      "regenerate": true
+    },
+    {
+      "n": 5,
+      "id": "A08",
+      "start": 21.833333333333336,
+      "end": 34.2,
+      "generation_seconds": 13,
+      "required_seconds": 12.366667,
+      "regenerate": true
+    },
+    {
+      "n": 6,
+      "id": "A09",
+      "start": 34.2,
+      "end": 46.33333333333333,
+      "generation_seconds": 13,
+      "required_seconds": 12.133333,
+      "regenerate": true
+    },
+    {
+      "n": 7,
+      "id": "A15",
+      "start": 46.33333333333333,
+      "end": 48.599999999999994,
+      "generation_seconds": 3,
+      "required_seconds": 2.266667,
+      "regenerate": true
+    },
+    {
+      "n": 8,
+      "id": "CTA_BLUR",
+      "start": 48.599999999999994,
+      "end": 57.83333333333333,
+      "source": "ending-assets/scene-01.png",
+      "static": true
+    },
+    {
+      "n": 9,
+      "id": "BRAND",
+      "start": 57.83333333333333,
+      "end": 60.9,
+      "source": "ending-assets/scene-02.png",
+      "static": true
+    }
+  ],
+  "selected_ids": [
+    "B04",
+    "B02",
+    "A05",
+    "A13",
+    "A08",
+    "A09",
+    "A15"
+  ],
+  "A01_removed": true,
+  "normal_playback_speed": 1,
+  "hold_policy": "No freeze padding, replay, or time stretching in seven motion scenes; only CTA and logo intentionally static",
+  "cta_start": 48.6,
+  "logo_start": 57.8333333333,
+  "cta_reference": "Actual uncaptioned dough photograph used in approved proofing Reel v9",
+  "brand_reference": "Actual white Unoxmall + small Goldbread ending used in approved proofing Reel v9",
+  "additional_generation_credits": 0,
+  "posted": false,
+  "source_voice_duration": 62.56,
+  "removed_seconds": 3.5999999999999996,
+  "voice_duration": 58.96,
+  "all_seven_motion_clips_new": true,
+  "actual_waveform_cut_refinement": "First cut 5.0333 and foil-to-product cut 34.2 fall within measured silence before the next word, rather than ASR-estimated word timestamps."
+}

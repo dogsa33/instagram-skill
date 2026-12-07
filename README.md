@@ -2,7 +2,7 @@
 
 ## 골드브래드·우녹스몰 최신 운영 스킬
 
-**다른 PC에서 현재 자동화 작업을 시작하려면 [`skills/instagram-automation/`](skills/instagram-automation/)을 설치하세요.** 2026-12-02 현재 사용 중인 Codex 설치본을 기준으로 운영 지침, 제품 자료와 원본 사진, 승인 참고 릴스 v9, 카드뉴스 v4의 10장 이미지와 편집 원본을 함께 보관했습니다.
+**다른 PC에서 현재 자동화 작업을 시작하려면 [`skills/instagram-automation/`](skills/instagram-automation/)을 설치하세요.** 2026-12-07 현재 Codex 설치본의 운영 지침, 제품 원본과 동작 참고 영상, 음성 선행 제작 시간표, 아이콘을 적용한 승인 릴스와 한 문장 카드뉴스 10장, 이전 승인 참고본을 함께 보관했습니다.
 
 - [한국어 설치·공유 안내](docs/instagram-automation-ko.md)
 - [스킬 시작 문서](skills/instagram-automation/SKILL.md)
@@ -16,7 +16,7 @@
 https://github.com/dogsa33/instagram-skill 저장소의
 skills/instagram-automation 스킬을 설치해줘.
 참조 문서와 assets까지 모두 가져오고 파일 누락을 확인해줘.
-Higgsfield, ElevenLabs, Canva, WoopSocial, Metricool의 연결 상태를 확인하되
+Higgsfield, ElevenLabs, 미리캔버스, WoopSocial, Metricool의 연결 상태를 확인하되
 콘텐츠 생성이나 게시·예약은 아직 실행하지 마.
 ```
 
