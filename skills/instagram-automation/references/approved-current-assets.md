@@ -2,6 +2,12 @@
 
 이 자료는 사용자가 고른 정지 이미지와 대표이미지, 엔딩 및 최신 재제작 완료 영상의 참고다. 이전 v4/v5 영상은 음성 잘림과 정지 구간 때문에 재제작 대상이었으며 그 편집을 품질 승인 사례로 쓰지 않는다. 아래 2026-12-07 최종 재제작본과 구분한다.
 
+## 현재 스타일의 우선순위
+
+2026-12-09 사용자는 첫 발효 릴스의 타이포그래피와 믹서처럼 사실적인 베이커리 동작, 불필요한 설명이 적은 구성을 더 선호한다고 정정했다. [첫 발효 릴스](../assets/references/baking-reel-v9/final.mp4)와 [참고 정보](../assets/references/baking-reel-v9/reference.json)를 시각·말투 기준으로 먼저 본다. 두 번째 식빵 릴스에서는 질문 2회 구조와 필요한 수치 보조 아이콘을 유지하되 억지 손 동작·추가 정의 문장·다른 타이포를 반복하지 않는다. 이는 사용자 선호이며 분석 지표로 우열을 검증했다는 뜻이 아니다.
+
+머랭롤 편은 [승인 원고와 표지](meringue-roll-approved-20261209.md)를 먼저 읽는다. 음식 완성 사진 위 큰 질문형 표지와 현재 대본은 승인됐지만, 새 이미지·음성·영상 생성과 게시가 완료된 상태는 아니다.
+
 ## 2026-12-07 승인·게시된 완성 영상
 
 - [60.9초 최종 영상](../assets/references/bread-reel-icons-20261207/final.mp4), [질문형 대표이미지](../assets/references/bread-reel-icons-20261207/cover.jpg), [대본](../assets/references/bread-reel-icons-20261207/script-ko.txt), [실제 시간표](../assets/references/bread-reel-icons-20261207/timing-plan.json)

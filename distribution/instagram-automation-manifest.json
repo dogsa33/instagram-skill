@@ -1,15 +1,15 @@
 {
   "skill": "instagram-automation",
-  "snapshot_date": "2026-12-07",
+  "snapshot_date": "2026-12-09",
   "source": "Active Codex-installed skill; private machine paths and account-specific editor links omitted.",
-  "file_count": 97,
-  "total_bytes": 113386351,
+  "file_count": 98,
+  "total_bytes": 113399782,
   "files": [
     {
       "path": "SKILL.md",
-      "bytes": 31022,
-      "sha256": "c5221463f37b325a8fb4ec7942f3d2c1964c53df37ffdf07110f70686bb4a35c",
-      "source_sha256": "c5221463f37b325a8fb4ec7942f3d2c1964c53df37ffdf07110f70686bb4a35c",
+      "bytes": 32072,
+      "sha256": "a914a5a7c8c8df06987c74906e543d547ec46ae122cd4e7e64b7c8f4ef2a6f66",
+      "source_sha256": "a914a5a7c8c8df06987c74906e543d547ec46ae122cd4e7e64b7c8f4ef2a6f66",
       "distribution_change": null
     },
     {
@@ -581,9 +581,9 @@
     },
     {
       "path": "references/approved-current-assets.md",
-      "bytes": 4362,
-      "sha256": "b6f8b5f6c2d963e6995f22ee2d62f526e66014dd851de421ec6760cb1a909568",
-      "source_sha256": "b6f8b5f6c2d963e6995f22ee2d62f526e66014dd851de421ec6760cb1a909568",
+      "bytes": 5325,
+      "sha256": "4228ad0079c3d782656ed53921318e78765672c53b1d53b2776cb37e67116d08",
+      "source_sha256": "4228ad0079c3d782656ed53921318e78765672c53b1d53b2776cb37e67116d08",
       "distribution_change": null
     },
     {
@@ -595,23 +595,30 @@
     },
     {
       "path": "references/content-cycle.md",
-      "bytes": 21163,
-      "sha256": "ab2429ee6a0c543c8e4bfce11105550b2f2ad684a3f95d33414bd8b11dd80ce3",
-      "source_sha256": "ab2429ee6a0c543c8e4bfce11105550b2f2ad684a3f95d33414bd8b11dd80ce3",
+      "bytes": 24843,
+      "sha256": "a4afef0a3cb7772e2b72512dcd7e9b171acfbe3baeed2b01fb3030cec572e9f2",
+      "source_sha256": "a4afef0a3cb7772e2b72512dcd7e9b171acfbe3baeed2b01fb3030cec572e9f2",
       "distribution_change": null
     },
     {
       "path": "references/image-production.md",
-      "bytes": 19050,
-      "sha256": "c31291527f6f921c6d666052962b527d07eacb3415b1f03ca41bf290aa10e1f8",
-      "source_sha256": "c31291527f6f921c6d666052962b527d07eacb3415b1f03ca41bf290aa10e1f8",
+      "bytes": 19310,
+      "sha256": "f07d5cd823d71579aab3199e4c6e636407f95f15814ce232871f6df97d3e2965",
+      "source_sha256": "f07d5cd823d71579aab3199e4c6e636407f95f15814ce232871f6df97d3e2965",
       "distribution_change": null
     },
     {
       "path": "references/korean-ad-typography.md",
-      "bytes": 18856,
-      "sha256": "a98e879c1a4ca1106f20f81a871f98bb439d9692c5e5cb3d8f42f269b4f28435",
-      "source_sha256": "a98e879c1a4ca1106f20f81a871f98bb439d9692c5e5cb3d8f42f269b4f28435",
+      "bytes": 20673,
+      "sha256": "b72de49d638e1a8303f37571d96c7d3e56243df82ffb89134b6fdf388818cb52",
+      "source_sha256": "b72de49d638e1a8303f37571d96c7d3e56243df82ffb89134b6fdf388818cb52",
+      "distribution_change": null
+    },
+    {
+      "path": "references/meringue-roll-approved-20261209.md",
+      "bytes": 3730,
+      "sha256": "190835f847c27ecec253979178f1b2b2e54c6f6b8141718e5df3fe0491df02b7",
+      "source_sha256": "190835f847c27ecec253979178f1b2b2e54c6f6b8141718e5df3fe0491df02b7",
       "distribution_change": null
     },
     {
@@ -623,16 +630,16 @@
     },
     {
       "path": "references/product-motion-references.md",
-      "bytes": 4439,
-      "sha256": "e6225da5f0317c103f8adec8af56ac4055d292dc06017efbe9ac4f5480023582",
-      "source_sha256": "e6225da5f0317c103f8adec8af56ac4055d292dc06017efbe9ac4f5480023582",
+      "bytes": 4528,
+      "sha256": "eb0a63dea5e164c56e1845c032c8c71a94c6bef98f2dcac7ab95c488851e90a8",
+      "source_sha256": "eb0a63dea5e164c56e1845c032c8c71a94c6bef98f2dcac7ab95c488851e90a8",
       "distribution_change": null
     },
     {
       "path": "references/production-timing.md",
-      "bytes": 3983,
-      "sha256": "71204ca1b9741910167730be10e5248b72f45fa2989e07a991c0149e38b6670e",
-      "source_sha256": "71204ca1b9741910167730be10e5248b72f45fa2989e07a991c0149e38b6670e",
+      "bytes": 5013,
+      "sha256": "1f4a301f22bc01d997ff6daa94ba967f254595ee6ea6cb7c7c83e658599d6603",
+      "source_sha256": "1f4a301f22bc01d997ff6daa94ba967f254595ee6ea6cb7c7c83e658599d6603",
       "distribution_change": null
     },
     {
@@ -672,9 +679,9 @@
     },
     {
       "path": "references/reels-operations.md",
-      "bytes": 22595,
-      "sha256": "bca21ef9660d25a97a8516dbf550d33e85064cfd059e5515542971d762cf055c",
-      "source_sha256": "bca21ef9660d25a97a8516dbf550d33e85064cfd059e5515542971d762cf055c",
+      "bytes": 23407,
+      "sha256": "dde55e041a70c38f2ab1099974148a3e4352023e5813b104af091e026c9117dd",
+      "source_sha256": "dde55e041a70c38f2ab1099974148a3e4352023e5813b104af091e026c9117dd",
       "distribution_change": null
     },
     {
