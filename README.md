@@ -2,7 +2,7 @@
 
 ## 골드브래드·우녹스몰 최신 운영 스킬
 
-**다른 PC에서 현재 자동화 작업을 시작하려면 [`skills/instagram-automation/`](skills/instagram-automation/)을 설치하세요.** 2026-12-09 최신 대본·대표이미지·사실적인 영상 제작 기준과 기존 Codex 설치본의 운영 지침, 제품 원본과 동작 참고 영상, 음성 선행 제작 시간표, 아이콘을 적용한 승인 릴스와 한 문장 카드뉴스 10장, 이전 승인 참고본을 함께 보관했습니다.
+**다른 PC에서 현재 자동화 작업을 시작하려면 [`skills/instagram-automation/`](skills/instagram-automation/)을 설치하세요.** 2026-12-11 제품 기능·메뉴 확장형 홍보와 대본·대표이미지·사실적인 영상 제작 기준과 기존 Codex 설치본의 운영 지침, 제품 원본과 동작 참고 영상, 음성 선행 제작 시간표, 아이콘을 적용한 승인 릴스와 한 문장 카드뉴스 10장, 이전 승인 참고본을 함께 보관했습니다.
 
 - [한국어 설치·공유 안내](docs/instagram-automation-ko.md)
 - [스킬 시작 문서](skills/instagram-automation/SKILL.md)
