@@ -1,0 +1,47 @@
+﻿[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Main,Black Han Sans,72,&H00F3F8FA,&H004ED3FF,&H00121A21,&HA0000000,0,0,0,0,100,100,0,0,1,3,2,5,95,145,0,1
+Style: Purchase,Black Han Sans,72,&H00F3F8FA,&H004ED3FF,&H00121A21,&HA0000000,0,0,0,0,100,100,0,0,1,3,2,5,95,145,0,1
+Style: Icon,Arial,20,&H004ED3FF,&H004ED3FF,&H00665B48,&H60000000,0,0,0,0,100,100,0,0,1,0,0,5,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:02.24,Main,,0,0,0,,{\an5\pos(540,1280)\fad(70,50)}{\c&H4ED3FF&\fs72}설마{\rMain}, {\c&H4ED3FF&\fs72}머랭롤{\rMain} 만들 때
+Dialogue: 0,0:00:02.24,0:00:04.47,Main,,0,0,0,,{\an5\pos(540,1280)\fad(70,50)}설탕을 처음부터\N한꺼번에 넣으시나요?
+Dialogue: 0,0:00:04.79,0:00:06.80,Main,,0,0,0,,{\an5\pos(540,1280)\fad(70,50)}그러면 흰자\N거품을 올리는 데
+Dialogue: 0,0:00:06.80,0:00:08.50,Main,,0,0,0,,{\an5\pos(540,1280)\fad(70,50)}시간이 더 걸릴 수 있습니다.
+Dialogue: 0,0:00:08.87,0:00:11.44,Main,,0,0,0,,{\an5\pos(540,1280)\fad(70,50)}흰자를 먼저 단단하게\N휘핑한 뒤,
+Dialogue: 0,0:00:11.44,0:00:13.83,Main,,0,0,0,,{\an5\pos(540,1280)\fad(70,50)}설탕을 {\c&H4ED3FF&\fs72}한 큰술씩{\rMain}\N나눠 넣으세요.
+Dialogue: 0,0:00:14.11,0:00:16.28,Main,,0,0,0,,{\an5\pos(540,1280)\fad(70,50)}넣을 때마다 충분히 휘핑해
+Dialogue: 0,0:00:16.28,0:00:18.78,Main,,0,0,0,,{\an5\pos(540,1280)\fad(70,50)}매끄럽고 윤기 나는\N머랭을 만드세요.
+Dialogue: 0,0:00:19.07,0:00:20.80,Main,,0,0,0,,{\an5\pos(540,1280)\fad(70,50)}{\c&H4ED3FF&\fs72}그런데{\rMain} {\c&H4ED3FF&\fs72}머랭롤{\rMain}도
+Dialogue: 0,0:00:20.80,0:00:22.99,Main,,0,0,0,,{\an5\pos(540,1280)\fad(70,50)}머랭쿠키처럼 바싹\N구워야 할까요?
+Dialogue: 0,0:00:23.28,0:00:25.68,Main,,0,0,0,,{\an5\pos(540,1280)\fad(70,50)}아닙니다.\N말아야 하는 시트는
+Dialogue: 0,0:00:25.68,0:00:28.22,Main,,0,0,0,,{\an5\pos(540,1280)\fad(70,50)}속까지 바짝 말리지\N않는 게 중요합니다.
+Dialogue: 0,0:00:28.51,0:00:31.04,Main,,0,0,0,,{\an5\pos(540,1280)\fad(70,50)}팬 오븐 {\c&H4ED3FF&\fs80}170도{\rMain}에서 {\c&H4ED3FF&\fs80}10분{\rMain},
+Dialogue: 0,0:00:31.04,0:00:34.90,Main,,0,0,0,,{\an5\pos(540,1280)\fad(70,50)}이후 {\c&H4ED3FF&\fs80}140도{\rMain}로 낮춰\N{\c&H4ED3FF&\fs80}5~7분{\rMain} 더 구우세요.
+Dialogue: 0,0:00:35.14,0:00:37.94,Main,,0,0,0,,{\an5\pos(540,1280)\fad(70,50)}{\c&H4ED3FF&\fs72}머랭롤{\rMain}뿐 아니라\N마카롱과 머랭쿠키도
+Dialogue: 0,0:00:37.94,0:00:39.37,Main,,0,0,0,,{\an5\pos(540,1280)\fad(70,50)}만들어보고 싶으시다고요?
+Dialogue: 0,0:00:39.77,0:00:41.26,Main,,0,0,0,,{\an5\pos(540,1280)\fad(70,50)}이때 {\c&H4ED3FF&\fs72}골드오븐{\rMain}은
+Dialogue: 0,0:00:41.26,0:00:43.94,Main,,0,0,0,,{\an5\pos(540,1280)\fad(70,50)}컨벡션과 상하 가열, 송풍 등
+Dialogue: 0,0:00:43.94,0:00:45.98,Main,,0,0,0,,{\an5\pos(540,1280)\fad(70,50)}다양한 모드를\N선택할 수 있습니다.
+Dialogue: 0,0:00:46.33,0:00:48.98,Main,,0,0,0,,{\an5\pos(540,1280)\fad(70,50)}굽기부터 식힘과 건조까지,
+Dialogue: 0,0:00:48.98,0:00:51.33,Main,,0,0,0,,{\an5\pos(540,1280)\fad(70,50)}메뉴와 작업 단계에\N맞춰 활용하세요.
+Dialogue: 0,0:00:51.66,0:00:53.23,Purchase,,0,0,0,,{\an5\pos(540,960)\fad(70,50)}{\c&H4ED3FF&\fs72}지금{\rPurchase} {\c&H4ED3FF&\fs72}우녹스몰{\rPurchase}에서
+Dialogue: 0,0:00:53.23,0:00:56.14,Purchase,,0,0,0,,{\an5\pos(540,960)\fad(70,50)}{\c&H4ED3FF&\fs72}골드오븐{\rPurchase}을 회원 현금구매\N특가로 만나보세요.
+Dialogue: 1,0:00:28.51,0:00:34.90,Icon,,0,0,0,,{\an5\pos(540,1125)\frz0\fscx82\fscy82\t(0,180,\fscx108\fscy108)\t(180,300,\fscx100\fscy100)\fad(100,130)\bord0\p1\c&H4ED3FF&\shad2\4c&H20170E&\4a&H75&}m 15 12 b 15 5 20 0 26 0 b 32 0 37 5 37 12 l 37 79 b 46 84 52 93 52 103 b 52 117 40 128 26 128 b 12 128 0 117 0 103 b 0 93 6 84 15 79 l 15 12 m 21 12 l 21 82 24 82 24 42 28 42 28 82 31 82 31 12 21 12 m 46 17 l 70 17 70 21 46 21 l 46 17 m 46 38 l 62 38 62 42 46 42 l 46 38 m 46 59 l 70 59 70 63 46 63 l 46 59
+Dialogue: 2,0:00:56.46,0:00:59.31,Purchase,,0,0,0,,{\an5\pos(540,870)\fs64\c&HB4B4B4&\bord1.5\shad1\fad(70,50)}1,950,000원
+Dialogue: 2,0:00:56.46,0:00:59.31,Purchase,,0,0,0,,{\an4\pos(728,870)\fs48\c&HF3F8FA&\bord1.5\shad1\fad(70,50)}에서
+Dialogue: 3,0:00:57.05,0:00:59.31,Icon,,0,0,0,,{\an7\pos(354,866)\p1\bord0\shad0\c&H4851FF&\fscx0\t(0,240,\fscx100)\fad(0,50)}m 0 0 l 372 0 372 7 0 7
+Dialogue: 2,0:00:57.63,0:00:59.31,Purchase,,0,0,0,,{\an5\pos(540,1010)\fs112\c&H4ED3FF&\bord3\shad2\fscx94\fscy94\t(0,160,\fscx103\fscy103)\t(160,280,\fscx100\fscy100)\fad(90,50)}1,490,000원{\fs58\c&HF3F8FA&}으로,
+Dialogue: 2,0:00:59.31,0:01:01.35,Purchase,,0,0,0,,{\an5\pos(540,960)\fad(70,50)}{\c&H4851FF&\fs80}46만 원{\rPurchase}을\N아낄 수 있습니다.
+Dialogue: 1,0:00:56.46,0:00:59.31,Icon,,0,0,0,,{\an5\pos(540,755)\frz-12\fscx82\fscy82\t(0,180,\fscx108\fscy108)\t(180,300,\fscx100\fscy100)\fad(100,130)\bord0\p1\c&H4ED3FF&\shad2\4c&H20170E&\4a&H75&}m 0 0 l 102 0 136 33 102 66 0 66 l 0 0 m 107 26 b 103 26 100 29 100 33 b 100 37 103 40 107 40 b 111 40 114 37 114 33 b 114 29 111 26 107 26 m 22 22 l 22 27 75 27 75 22 22 22 m 22 39 l 22 44 60 44 60 39 22 39
+Dialogue: 1,0:00:59.31,0:01:01.35,Icon,,0,0,0,,{\an5\pos(540,805)\frz-12\fscx82\fscy82\t(0,180,\fscx108\fscy108)\t(180,300,\fscx100\fscy100)\fad(100,130)\bord0\p1\c&H4ED3FF&\shad2\4c&H20170E&\4a&H75&}m 0 0 l 102 0 136 33 102 66 0 66 l 0 0 m 107 26 b 103 26 100 29 100 33 b 100 37 103 40 107 40 b 111 40 114 37 114 33 b 114 29 111 26 107 26 m 22 22 l 22 27 75 27 75 22 22 22 m 22 39 l 22 44 60 44 60 39 22 39

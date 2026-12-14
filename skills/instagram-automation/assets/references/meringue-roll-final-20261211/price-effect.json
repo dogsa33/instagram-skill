@@ -1,0 +1,50 @@
+{
+  "status": "COMPLETED_AWAITING_USER_REVIEW",
+  "source": "meringue-roll-63s-hyuk-piano-final.mp4",
+  "output": "meringue-roll-63s-hyuk-piano-price-strike.mp4",
+  "changed_interval": [
+    56.46,
+    61.35
+  ],
+  "old_price": 1950000,
+  "new_price": 1490000,
+  "saving": 460000,
+  "effect": {
+    "old_price_display": "1,950,000원",
+    "old_price_color": "#B4B4B4",
+    "red_strike_start": 57.05,
+    "strike_draw_seconds": 0.24,
+    "new_price_start": 57.63,
+    "new_price_font_size": 112,
+    "saving_color": "#FF5148"
+  },
+  "all_other_caption_events_unchanged": true,
+  "background_clips_and_timing_unchanged": true,
+  "audio": "stream copy from user-approved final",
+  "new_generation_credits": 0,
+  "posted": false,
+  "sha256": "368713eff696b8c1c5a5f5f9d92368d0f2e63ea589dedeb954956965273f6f57",
+  "preview": "price-strike-preview.mp4",
+  "audio_stream_hash_identical": true,
+  "audio_hash": "SHA256=7f1e6a21b144031e9cf830a2eefb622a778990b8028a896109b6b628c1d89644",
+  "duration_seconds": 62.6,
+  "full_decode": "passed",
+  "probe": {
+    "streams": [
+      {
+        "codec_type": "video",
+        "width": 1080,
+        "height": 1920,
+        "avg_frame_rate": "30/1"
+      },
+      {
+        "codec_type": "audio",
+        "avg_frame_rate": "0/0"
+      }
+    ],
+    "format": {
+      "duration": "62.600000",
+      "size": "29958221"
+    }
+  }
+}

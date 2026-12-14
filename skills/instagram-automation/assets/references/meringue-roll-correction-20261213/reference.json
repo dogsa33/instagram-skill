@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-13",
+  "status": "VOICE_COMPLETED_REVISED_VIDEO_AND_CAROUSEL_NOT_CREATED",
+  "duration_seconds": 64,
+  "voice_label": "Hyuk",
+  "generations_count": 1,
+  "files": [
+    {
+      "file": "narration.mp3",
+      "sha256": "0d30fa40dab2e77b8d41007218cc73086050f79994757a94760e64fb172d79c6"
+    },
+    {
+      "file": "script-ko.txt",
+      "sha256": "2e05360a9d791b82cb97719f110bc49969a806a716259ea5f2e98a8d8d7905fc"
+    }
+  ]
+}

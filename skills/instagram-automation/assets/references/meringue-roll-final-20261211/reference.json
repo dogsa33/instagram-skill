@@ -1,0 +1,48 @@
+{
+  "approved": "2026-12-11",
+  "scope": "Final approved and published meringue-roll example; no authorization for new generation or publication",
+  "durationSeconds": 62.6,
+  "highlightColor": "#FFD34E",
+  "font": "Black Han Sans",
+  "voice": "User-selected Hyuk, 1x",
+  "music": "Warm piano with a gently lively pulse; no guitar",
+  "instagram": "https://www.instagram.com/reel/Dgy9T5OvCXG/",
+  "threads": "https://www.threads.com/@unoxmall/post/Dgy9Tx_gVS1",
+  "youtube": "https://www.youtube.com/shorts/6dL9PrAwgzc",
+  "priceExample": {
+    "verifiedAt": "2026-12-11",
+    "product": "골드오븐 단품",
+    "condition": "회원 현금구매",
+    "old": 1950000,
+    "new": 1490000,
+    "saving": 460000,
+    "reuse": "Reverify current product and conditions before use"
+  },
+  "files": [
+    {
+      "file": "final.mp4",
+      "bytes": 29975352,
+      "sha256": "1e263bad71abb5cfdde064d91ead3a552e961058770c49cddf4a7306a652b627"
+    },
+    {
+      "file": "cover.png",
+      "bytes": 3510626,
+      "sha256": "c6038d92e6ce84c14e1a0ab6fd59cbe78bfbaafd5e07f9b9ca5d67c1e211f9be"
+    },
+    {
+      "file": "captions.ass",
+      "bytes": 6079,
+      "sha256": "bef7ca9eb08fcf9f731527b97b798b7ffe58f4a0ffae2cb4fb0a0b26b5076f35"
+    },
+    {
+      "file": "price-effect.json",
+      "bytes": 1411,
+      "sha256": "befe97c453b3a9d3d47b24330c12515111e4a4fefbf760b8ce693ba577247753"
+    },
+    {
+      "file": "captions.json",
+      "bytes": 2269,
+      "sha256": "2abdd39634f7c66dedaa102632186b710f046511c6c21fbf8746991f25bb54d3"
+    }
+  ]
+}

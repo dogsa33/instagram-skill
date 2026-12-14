@@ -1,12 +1,14 @@
 # 선택 이미지와 대표이미지 참고
 
+> **현재 진행 상태(2026-12-13):** 머랭롤의 설탕 투입 공정 설명이 수정되었다. [수정 대본과 새 음성](meringue-roll-correction-20261213.md)을 확인한다. 아래 2026-12-11 영상·카드뉴스는 기존 게시본으로 보존하며, 수정 완료본으로 혼동하지 않는다.
+
 이 자료는 사용자가 고른 정지 이미지와 대표이미지, 엔딩 및 최신 재제작 완료 영상의 참고다. 이전 v4/v5 영상은 음성 잘림과 정지 구간 때문에 재제작 대상이었으며 그 편집을 품질 승인 사례로 쓰지 않는다. 아래 2026-12-07 최종 재제작본과 구분한다.
 
 ## 현재 스타일의 우선순위
 
 2026-12-09 사용자는 첫 발효 릴스의 타이포그래피와 믹서처럼 사실적인 베이커리 동작, 불필요한 설명이 적은 구성을 더 선호한다고 정정했다. [첫 발효 릴스](../assets/references/baking-reel-v9/final.mp4)와 [참고 정보](../assets/references/baking-reel-v9/reference.json)를 시각·말투 기준으로 먼저 본다. 두 번째 식빵 릴스에서는 질문 2회 구조와 필요한 수치 보조 아이콘을 유지하되 억지 손 동작·추가 정의 문장·다른 타이포를 반복하지 않는다. 이는 사용자 선호이며 분석 지표로 우열을 검증했다는 뜻이 아니다.
 
-머랭롤 편은 [승인 원고와 표지](meringue-roll-approved-20261209.md)를 먼저 읽는다. 음식 완성 사진 위 큰 질문형 표지와 현재 대본은 승인됐지만, 새 이미지·음성·영상 생성과 게시가 완료된 상태는 아니다.
+머랭롤 편은 [승인 원고와 표지](meringue-roll-approved-20261209.md)와 아래 2026-12-11 최종 승인·게시본을 함께 본다. 원고만 승인된 초기 상태와 달리 현재 영상·Hyuk 음성·피아노·대표이미지와 세 채널 게시가 완료됐다. 새 편의 생성·게시 승인을 뜻하지 않는다.
 
 ## 2026-12-07 승인·게시된 완성 영상
 
@@ -37,3 +39,11 @@
 - [파일 범위와 해시](../assets/references/bread-doneness-approved-stills/manifest.json).
 
 다음 편은 이 파일을 복사해 반복하기보다 사용자 제품 원본·동작 참고와 함께 새 구도 제작의 참고로 삼는다. 생성 이미지의 작은 라벨을 실물 사양 근거로 쓰지 않는다. 정확한 외형 근거는 등록된 실제 제품 사진이다.
+
+## 2026-12-11 머랭롤 최종 승인·게시본
+
+- [62.6초 최종 영상](../assets/references/meringue-roll-final-20261211/final.mp4), [별도 대표이미지](../assets/references/meringue-roll-final-20261211/cover.png), [전문 자막과 효과](../assets/references/meringue-roll-final-20261211/captions.ass), [가격 효과 정보](../assets/references/meringue-roll-final-20261211/price-effect.json), [실제 게시 캡션](../assets/references/meringue-roll-final-20261211/captions.json), [출처·범위·해시](../assets/references/meringue-roll-final-20261211/reference.json).
+- 기존 Black Han Sans와 따뜻한 흰색, 본문·표지·보조 아이콘의 선명한 노란색 `#FFD34E`, 회색 원가 위 빨간 취소선, 큰 노란 할인가와 빨간 절감액을 적용했다. 따뜻하면서 생기 있는 박자의 피아노와 Hyuk 1배속을 사용했다.
+- 완성 머랭롤 단면 사진 위 질문 세 줄의 대표이미지를 본문보다 큰 타이포로 구성했다. 표지를 영상 앞 정지 장면으로 붙이지 않았다. 장면 전환·전문 자막·음성은 확정한 실제 시간표를 유지했다.
+- [Instagram 일반 릴스](https://www.instagram.com/reel/Dgy9T5OvCXG/), [Threads](https://www.threads.com/@unoxmall/post/Dgy9Tx_gVS1), [YouTube Short](https://www.youtube.com/shorts/6dL9PrAwgzc). 이 편은 일반 게시만 한 사례다. 가격은 당시 확인한 골드오븐 회원 현금구매 단품 혜택이며 다음 제작 때 재확인한다.
+- 폰트·사실적인 동작은 첫 발효 릴스의 선호를 이어가고 색·가격 효과·BGM·캡션은 이번 최종본을 우선한다. 이 편의 정확한 길이·씬 수·음악 박자·가격을 다음 편에 고정하지 않는다.

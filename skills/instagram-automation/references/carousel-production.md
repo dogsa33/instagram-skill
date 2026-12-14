@@ -10,8 +10,8 @@
 - [질문형 표지](../assets/references/bread-carousel-one-sentence-20261207/slide-01.jpg), [온도와 적용 조건](../assets/references/bread-carousel-one-sentence-20261207/slide-03.jpg)
 - [실천 불편 한 문장](../assets/references/bread-carousel-one-sentence-20261207/slide-06.jpg), [제품의 도움 한 문장](../assets/references/bread-carousel-one-sentence-20261207/slide-07.jpg)
 - [판매처](../assets/references/bread-carousel-one-sentence-20261207/slide-08.jpg), [혜택](../assets/references/bread-carousel-one-sentence-20261207/slide-09.jpg), [로고 엔딩](../assets/references/bread-carousel-one-sentence-20261207/slide-10.jpg)
-- [페이지별 문장](../assets/references/bread-carousel-one-sentence-20261207/cards-text.json), [캡션](../assets/references/bread-carousel-one-sentence-20261207/caption.txt), [승인본과 게시 기록](../assets/references/bread-carousel-one-sentence-20261207/reference.json)
-- [Instagram](https://www.instagram.com/p/DgoSBu0Gkyk/), [Threads](https://www.threads.com/@unoxmall/post/DgoSEeeGkA3)
+- [페이지별 문장](../assets/references/bread-carousel-one-sentence-20261207/cards-text.json), [캡션](../assets/references/bread-carousel-one-sentence-20261207/caption.txt), [편집본과 게시 기록](../assets/references/bread-carousel-one-sentence-20261207/reference.json)
+- [미리캔버스 편집본](https://www.miricanvas.com/v2/design2/0f7a59e9-fb61-4801-bb04-251252ba7336), [Instagram](https://www.instagram.com/p/DgoSBu0Gkyk/), [Threads](https://www.threads.com/@unoxmall/post/DgoSEeeGkA3)
 
 배치와 표현 방식의 참고이며 사진, 글, 할인액을 다음 편에 그대로 반복하지 않는다. 가격과 계정 연결은 실행 시 다시 확인한다. 제품의 정확한 외형은 등록된 실제 제품 자료가 기준이다.
 
