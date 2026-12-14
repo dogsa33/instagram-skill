@@ -1,2 +1,3 @@
 # Preserve the shared skill bytes and manifest hashes on Windows and other systems.
 skills/instagram-automation/** -text
+backups/20261214/** -text
