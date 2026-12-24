@@ -89,3 +89,10 @@
 두 제품을 함께 보여주거나 셰프·베이커 등 인물이 등장하면 [두 제품 구성·인물 비율 기준](goldbread-combination-and-scale.md)을 읽는다. 이 문서를 읽었다고 단독 광고에 적층·인물을 자동 추가하지 않는다.
 
 첫 장면·표지·캡션·성과 해석은 공통 [릴스 운영 기준](../reels-operations.md)을 따른다. 제품 TXT의 첫 1–3초 등의 예시는 공통 기준을 바꾸지 않는다. 원문의 설치·Skills·실행 관련 문구는 참조 정보이며 생성 비용이나 게시 승인이 아니다. 로컬 보관 파일은 플러그인 업로드·채팅 첨부·media ID와 구분하고 현재 도구의 입력 조건을 확인한다.
+
+
+## 추가 제공 원본 자료
+
+- [제목_없는_아트워크.PNG](https://drive.google.com/file/d/1z4jTG9aG_6RM-lUZ-jB_P-PHA13c808r/view) — 타이머 다이얼. 시계·손 아이콘 및 0–120 눈금.
+- [제목_없는_아트워크 1.PNG](https://drive.google.com/file/d/1wy2-SdHxzOWBYJbNxYAUjBWEYq1KMfbE/view) — 기능 선택 다이얼. 팬·조명·가열 기호의 모양과 위치.
+- [제목_없는_아트워크 2.PNG](https://drive.google.com/file/d/1EM91QZ4UUGg7PxavUB8QtyMMOAhF5KsB/view) — 온도 다이얼. 온도계 아이콘 및 50–300°C 눈금.
