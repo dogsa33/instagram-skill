@@ -6,19 +6,19 @@
 
 ## 골드오븐
 
-- [문 열기](../assets/references/product-motion-20261204/oven-door-open.mp4), [표본 프레임](../assets/references/product-motion-20261204/oven-door-open-contact.jpg)
-- [트레이 넣기](../assets/references/product-motion-20261204/oven-tray-in.mp4), [표본 프레임](../assets/references/product-motion-20261204/oven-tray-in-contact.jpg)
-- [트레이 꺼내기](../assets/references/product-motion-20261204/oven-tray-out.mp4), [표본 프레임](../assets/references/product-motion-20261204/oven-tray-out-contact.jpg)
-- [문 닫기](../assets/references/product-motion-20261204/oven-door-close.mp4), [표본 프레임](../assets/references/product-motion-20261204/oven-door-close-contact.jpg)
+- [문 열기](../assets/references/product-motion-20261204/oven-door-open.mp4), [표본 프레임](https://drive.google.com/file/d/1fhyni-diOBSSlZYL6M27MX1cf5gkqc92/view)
+- [트레이 넣기](../assets/references/product-motion-20261204/oven-tray-in.mp4), [표본 프레임](https://drive.google.com/file/d/1DOubzHqdvoRjTgXNtxHfyo1XiF19TND7/view)
+- [트레이 꺼내기](../assets/references/product-motion-20261204/oven-tray-out.mp4), [표본 프레임](https://drive.google.com/file/d/1wFb8VIDonMppx8ZKXJmHEr7ljwh3Zq95/view)
+- [문 닫기](../assets/references/product-motion-20261204/oven-door-close.mp4), [표본 프레임](https://drive.google.com/file/d/1L4X9DKy6EROpLQ8nErPDIQYrLdb-_xjG/view)
 
 문은 하단 가로 힌지를 축으로 앞·아래로 열리고, 닫을 때 손잡이와 문이 함께 위로 회전한다. 손잡이가 문에서 분리되거나 앞으로 부풀어 튀어나오면 실패다. 트레이는 양옆 지지부에 수평으로 얹혀 들어가고 나온다. 서로 다른 원본 영상의 빈 내부와 트레이가 있는 내부를 같은 순간의 앞뒤처럼 무조건 연결하지 않는다.
 
 ## 골드발효기
 
-- [트레이 넣기](../assets/references/product-motion-20261204/proofer-tray-in.mp4), [표본 프레임](../assets/references/product-motion-20261204/proofer-tray-in-contact.jpg)
-- [문 닫기](../assets/references/product-motion-20261204/proofer-door-close.mp4), [표본 프레임](../assets/references/product-motion-20261204/proofer-door-close-contact.jpg)
-- [손으로 문 닫기](../assets/references/product-motion-20261204/proofer-door-close-by-hand.mp4), [표본 프레임](../assets/references/product-motion-20261204/proofer-door-close-by-hand-contact.jpg)
-- [트레이 지지 사진](../assets/references/product-motion-20261204/proofer-tray-photo.jpg)
+- [트레이 넣기](../assets/references/product-motion-20261204/proofer-tray-in.mp4), [표본 프레임](https://drive.google.com/file/d/1bnlWA4O3DO4rX2hAc3jlDBpzU3ZIJUHb/view)
+- [문 닫기](../assets/references/product-motion-20261204/proofer-door-close.mp4), [표본 프레임](https://drive.google.com/file/d/122TRFyxdKPdC1cuuIwqDbsBXv777Git2/view)
+- [손으로 문 닫기](../assets/references/product-motion-20261204/proofer-door-close-by-hand.mp4), [표본 프레임](https://drive.google.com/file/d/1a1S3qMUyLKT_3YEREs4JsIqa7b8wo3eL/view)
+- [트레이 지지 사진](https://drive.google.com/file/d/1zlWzkSq4YUaLJ9CtV0D92NFDy1BSh8WG/view)
 
 트레이 좌우 가장자리는 같은 높이의 돌출 받침에 얹힌다. 문닫기에서 손이 안 보인다고 자동 닫힘 기능을 주장하지 않는다. 문열기 원본은 제공되지 않았으며 사용자 확정 양문 구조와 닫기 반대 궤적으로 추론한 것이다. 가운데 손잡이를 당겨 각 문이 바깥쪽 세로 힌지를 축으로 좌우로 열린다. 정확한 최대 각도나 두 문 동시 작동은 이 자료만으로 확정하지 않는다. 제품 내부·로고를 좌우 반전해 다른 문처럼 만들지 않는다.
 

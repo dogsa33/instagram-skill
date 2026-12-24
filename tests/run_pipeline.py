@@ -43,7 +43,7 @@ def main():
     run(os.path.join(S, "check_setup.py"))
     shutil.copy(os.path.join(SK, "examples", "water-week", "bottle-en.json"), "slides.json")
     os.makedirs("media", exist_ok=True)
-    shutil.copy(os.path.join(SK, "examples", "water-week", "media", "earth.jpg"), "media/earth.jpg")
+    Image.new("RGB", (1200, 1200), (30, 120, 200)).save("media/earth.jpg", quality=92)
     run(os.path.join(S, "render_slides.py"), "slides.json", "--out", "slides")
     assert len([f for f in os.listdir("slides") if f.startswith("slide-")]) == 6
     story = json.load(open("slides.json"))

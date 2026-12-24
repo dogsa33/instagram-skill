@@ -43,9 +43,13 @@ Everything up to posting runs locally with Python, Pillow and ffmpeg. No paid AP
 npx skills add social-media-skills/instagram-skill -g -a claude-code -y
 ```
 
-![An example week made with the skill: a carousel on Earth's water in a 1-liter bottle in English and Spanish, a Story teaser, a single image and a Reel with its chosen cover, shown in the feed preview and the profile grid](skills/instagram-skill/examples/showcase.png)
+[An example week made with the skill: a carousel on Earth's water in a 1-liter bottle in English and Spanish, a Story teaser, a single image and a Reel with its chosen cover, shown in the feed preview and the profile grid](https://drive.google.com/file/d/1jwBgyT81pbV4fRUg5z39vSeRWYS4ppE8/view)
 
 *The example in [`examples/water-week/`](skills/instagram-skill/examples/water-week/): a week for a made-up science account in English and Spanish, with figures from the USGS Water Science School and a NASA photo. The slides, checks, preview, schedule and requests were made by the skill's scripts; the Reel is the account's own short, made with the Remotion Shorts Skill. See [CREDITS](skills/instagram-skill/examples/water-week/CREDITS.md).*
+
+### Reference images
+
+Reference images and generated example stills are stored in Google Drive. See the [image reference index](docs/drive-image-index.md) for each original repository path and Drive link. For local workflows that read example images by filename, download the needed files to the matching relative paths first. The distribution manifest linked above describes the historical 2026-12-14 snapshot.
 
 ## Contents
 

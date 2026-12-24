@@ -74,13 +74,13 @@
 
 | 용도 | Skill에 보관한 파일 | 원래 파일명 |
 |---|---|---|
-| 정면: 로고·도어·조작부·전체 비율 | [front.png](../../assets/products/goldbread-ef-423m/front.png) | KakaoTalk_20261125_174658387.png |
-| 정면 45도: 대표 장면·깊이·입체 외형 | [hero-45.png](../../assets/products/goldbread-ef-423m/hero-45.png) | KakaoTalk_20261125_172935472.png |
-| 측면: 깊이·전방 통풍구·패널 | [side.png](../../assets/products/goldbread-ef-423m/side.png) | KakaoTalk_20261125_174657971.png |
-| 후면: 패널·배출구·전원 케이블 | [rear.png](../../assets/products/goldbread-ef-423m/rear.png) | KakaoTalk_20261125_174657485.png |
-| 실제 계기판·손잡이 | [control-panel-real.jpg](../../assets/products/goldbread-ef-423m/control-panel-real.jpg) | KakaoTalk_20261125_172610390.jpg |
-| 실제 계기판: 로고·표시등·다이얼 보완 | [control-panel-real-02.jpg](../../assets/products/goldbread-ef-423m/control-panel-real-02.jpg) | KakaoTalk_20261125_172610390_01.jpg |
-| 실제 조리실: 후면 팬·상부 열선·가이드 | [interior-real.jpg](../../assets/products/goldbread-ef-423m/interior-real.jpg) | KakaoTalk_20261125_172117076.jpg |
+| 정면: 로고·도어·조작부·전체 비율 | [front.png](https://drive.google.com/file/d/1jlqW59kPm--AJI0GV5AgBITpXB_lPrnD/view) | KakaoTalk_20261125_174658387.png |
+| 정면 45도: 대표 장면·깊이·입체 외형 | [hero-45.png](https://drive.google.com/file/d/1Dsvmpg5WNgc7AmodaHofMP1GvC1vc0Hv/view) | KakaoTalk_20261125_172935472.png |
+| 측면: 깊이·전방 통풍구·패널 | [side.png](https://drive.google.com/file/d/1gOEm8_FG1MWlTrywGKGZEKvcl6vicNaV/view) | KakaoTalk_20261125_174657971.png |
+| 후면: 패널·배출구·전원 케이블 | [rear.png](https://drive.google.com/file/d/1J1bPoxMCDdSek1zlO2HuE7cYt0waNO6S/view) | KakaoTalk_20261125_174657485.png |
+| 실제 계기판·손잡이 | [control-panel-real.jpg](https://drive.google.com/file/d/15QntNZH3jTMPtn_LfD_IGd7Vjvr4VF5X/view) | KakaoTalk_20261125_172610390.jpg |
+| 실제 계기판: 로고·표시등·다이얼 보완 | [control-panel-real-02.jpg](https://drive.google.com/file/d/1bJ1nytUK568p_UapAnsXlgHVfKhgJsZ5/view) | KakaoTalk_20261125_172610390_01.jpg |
+| 실제 조리실: 후면 팬·상부 열선·가이드 | [interior-real.jpg](https://drive.google.com/file/d/1V1V2ijWLCYeWlUR7ejZCcx-MUUz7GY2F/view) | KakaoTalk_20261125_172117076.jpg |
 
 유지할 외형은 노란 GOLD OVEN, 검정 필기체 Made in Italy, 녹색·주황색 표시등, 검정 테두리·은색 중앙의 다이얼 3개, 검정 손잡이 1개, 단일 하향 도어, 검정 고정 받침발이다. 발효기의 디지털 조작부·양문·물통·이동 바퀴를 오븐에 추가하지 않는다. 표시등을 버튼으로 바꾸거나 계기판의 글자·눈금을 임의로 재작성하지 않는다.
 

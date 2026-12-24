@@ -14,8 +14,8 @@
 
 ## 2026-12-07 승인·게시된 완성 영상
 
-- [60.9초 최종 영상](../assets/references/bread-reel-icons-20261207/final.mp4), [질문형 대표이미지](../assets/references/bread-reel-icons-20261207/cover.jpg), [대본](../assets/references/bread-reel-icons-20261207/script-ko.txt), [실제 시간표](../assets/references/bread-reel-icons-20261207/timing-plan.json)
-- [온도계 샘플](../assets/references/bread-reel-icons-20261207/temperature.jpg), [가격표 샘플](../assets/references/bread-reel-icons-20261207/price-tag.jpg), [참고 정보와 해시](../assets/references/bread-reel-icons-20261207/reference.json)
+- [60.9초 최종 영상](../assets/references/bread-reel-icons-20261207/final.mp4), [질문형 대표이미지](https://drive.google.com/file/d/1N3oG_ZiJ3TJtpZJCaC3LwHyrAf7KkLZG/view), [대본](../assets/references/bread-reel-icons-20261207/script-ko.txt), [실제 시간표](../assets/references/bread-reel-icons-20261207/timing-plan.json)
+- [온도계 샘플](https://drive.google.com/file/d/1D2rpsVrX__whZIRD0XF_sZ-rEwQYAoCX/view), [가격표 샘플](https://drive.google.com/file/d/11GluotQFvXJTsKw0t6w5EuNcKejkN3K-/view), [참고 정보와 해시](../assets/references/bread-reel-icons-20261207/reference.json)
 - 실제 발화 길이에 맞춰 선택한 7개 본문 영상을 재제작하고, 기존 표지와 잔잔한 피아노, 후첨 전문 자막에 온도계·가격표 보조 문양을 적용한 승인 사례다. 해당 편의 길이와 7개 씬을 다음 편의 고정값으로 삼지 않는다.
 - [Instagram Trial](https://www.instagram.com/reel/DgoMEHeCDk_/), [YouTube Short](https://www.youtube.com/shorts/LLOTPC5ghg8), [Threads](https://www.threads.com/@unoxmall/post/DgoMzUXTNoz)
 - 같은 주제의 최신 카드뉴스는 [페이지당 한 문장 기준과 참고본](carousel-production.md)을 따른다. 할인 예시는 당시 일부 대상 오븐의 최대 금액이며 골드오븐의 고정 할인액으로 복제하지 않는다.
@@ -26,17 +26,17 @@
 
 | ID | 선택 이미지 | 활용 |
 |---|---|---|
-| B04 | [진한 구움색 식빵](../assets/references/bread-doneness-approved-stills/B04.png) | 첫 질문, 작은 제시 동작 |
-| B02 | [골드오븐 안 식빵](../assets/references/bread-doneness-approved-stills/B02.png) | 굽기, 장비 외관 고정 |
-| A05 | [중심 온도 확인](../assets/references/bread-doneness-approved-stills/A05.png) | 같은 각도의 온도계 동작 |
-| A13 | [식빵 접시 옮기기](../assets/references/bread-doneness-approved-stills/A13.png) | 지식 조건 설명 |
-| A08 | [느슨한 포일 덮기](../assets/references/bread-doneness-approved-stills/A08.png) | 두 번째 팁 |
-| A09 | [양쪽 레일에 트레이 넣기](../assets/references/bread-doneness-approved-stills/A09.png) | 문은 열린 채 고정 |
-| A15 | [크로와상 바구니](../assets/references/bread-doneness-approved-stills/A15.png) | 구매 질문 연결 |
+| B04 | [진한 구움색 식빵](https://drive.google.com/file/d/11w0WISeXs92k3qa-xKOeA8CN-FAKhcnt/view) | 첫 질문, 작은 제시 동작 |
+| B02 | [골드오븐 안 식빵](https://drive.google.com/file/d/11bx65gT55heyMNJ_J44MpOG_se0B2h72/view) | 굽기, 장비 외관 고정 |
+| A05 | [중심 온도 확인](https://drive.google.com/file/d/1T9Yshen1XUhYS5_qpkiv9PX-T6aOTDDw/view) | 같은 각도의 온도계 동작 |
+| A13 | [식빵 접시 옮기기](https://drive.google.com/file/d/1f4PfP-MMbVnsfmcYHJjMt5M0PQ0Eq8ql/view) | 지식 조건 설명 |
+| A08 | [느슨한 포일 덮기](https://drive.google.com/file/d/1puHUI_Pd5eCTIiowB-9z2DHCEbxw3YTH/view) | 두 번째 팁 |
+| A09 | [양쪽 레일에 트레이 넣기](https://drive.google.com/file/d/1jFZM4EJFqT6PN9sCro8jdp745znV3gaf/view) | 문은 열린 채 고정 |
+| A15 | [크로와상 바구니](https://drive.google.com/file/d/1GDFmdKYIaG9HRr--EjXmUpYIlZ8A3XCt/view) | 구매 질문 연결 |
 
-- [사용자가 좋아한 B04 대표이미지](../assets/references/bread-doneness-approved-stills/approved-cover-B04.jpg): 영상만 재제작할 때 그대로 보존한다. 비슷한 구도를 다시 생성하는 지시가 아니다.
-- [어두운 흐림 처리 전 반죽 사진](../assets/references/bread-doneness-approved-stills/cta-dough-source.png): 구매 안내의 전체 배경으로 흐림·어두움 처리하고 중앙 전문 자막만 표시한다. 로고는 넣지 않는다.
-- [마지막 흰색 브랜드 장면](../assets/references/bread-doneness-approved-stills/white-brand-ending.png): 큰 우녹스몰, 아래 작은 골드브래드 로고만 표시한다.
+- [사용자가 좋아한 B04 대표이미지](https://drive.google.com/file/d/1N3oG_ZiJ3TJtpZJCaC3LwHyrAf7KkLZG/view): 영상만 재제작할 때 그대로 보존한다. 비슷한 구도를 다시 생성하는 지시가 아니다.
+- [어두운 흐림 처리 전 반죽 사진](https://drive.google.com/file/d/10sZvbT2Iyr780KFjnGEX1jLr4kx9LnX_/view): 구매 안내의 전체 배경으로 흐림·어두움 처리하고 중앙 전문 자막만 표시한다. 로고는 넣지 않는다.
+- [마지막 흰색 브랜드 장면](https://drive.google.com/file/d/189D9FBgAXg_o6eGzP0wYt0FptX5XtLba/view): 큰 우녹스몰, 아래 작은 골드브래드 로고만 표시한다.
 - [예시 대본](../assets/references/bread-doneness-approved-stills/example-script-ko.txt): 구체적 지식→실천 불편→제품 도움→판매처 흐름의 참고다. 현재 할인 조건을 영구 사실로 복제하지 않는다.
 - [파일 범위와 해시](../assets/references/bread-doneness-approved-stills/manifest.json).
 
@@ -44,7 +44,7 @@
 
 ## 2026-12-11 머랭롤 최종 승인·게시본
 
-- [62.6초 최종 영상](../assets/references/meringue-roll-final-20261211/final.mp4), [별도 대표이미지](../assets/references/meringue-roll-final-20261211/cover.png), [전문 자막과 효과](../assets/references/meringue-roll-final-20261211/captions.ass), [가격 효과 정보](../assets/references/meringue-roll-final-20261211/price-effect.json), [실제 게시 캡션](../assets/references/meringue-roll-final-20261211/captions.json), [출처·범위·해시](../assets/references/meringue-roll-final-20261211/reference.json).
+- [62.6초 최종 영상](../assets/references/meringue-roll-final-20261211/final.mp4), [별도 대표이미지](https://drive.google.com/file/d/1oiEsDZhiw2giH__me-I48JVi2_2Y3Hf-/view), [전문 자막과 효과](../assets/references/meringue-roll-final-20261211/captions.ass), [가격 효과 정보](../assets/references/meringue-roll-final-20261211/price-effect.json), [실제 게시 캡션](../assets/references/meringue-roll-final-20261211/captions.json), [출처·범위·해시](../assets/references/meringue-roll-final-20261211/reference.json).
 - 기존 Black Han Sans와 따뜻한 흰색, 본문·표지·보조 아이콘의 선명한 노란색 `#FFD34E`, 회색 원가 위 빨간 취소선, 큰 노란 할인가와 빨간 절감액을 적용했다. 따뜻하면서 생기 있는 박자의 피아노와 Hyuk 1배속을 사용했다.
 - 완성 머랭롤 단면 사진 위 질문 세 줄의 대표이미지를 본문보다 큰 타이포로 구성했다. 표지를 영상 앞 정지 장면으로 붙이지 않았다. 장면 전환·전문 자막·음성은 확정한 실제 시간표를 유지했다.
 - [Instagram 일반 릴스](https://www.instagram.com/reel/Dgy9T5OvCXG/), [Threads](https://www.threads.com/@unoxmall/post/Dgy9Tx_gVS1), [YouTube Short](https://www.youtube.com/shorts/6dL9PrAwgzc). 이 편은 일반 게시만 한 사례다. 가격은 당시 확인한 골드오븐 회원 현금구매 단품 혜택이며 다음 제작 때 재확인한다.

@@ -8,16 +8,16 @@
 
 새 제작 전에 최신 미리보기와 관련 페이지를 실제로 열어 글 크기, 강조색, 사진과 글의 비중을 확인한다.
 
-- [최신 10페이지 미리보기](../assets/references/bread-carousel-one-sentence-20261207/preview.jpg)
-- [질문형 표지](../assets/references/bread-carousel-one-sentence-20261207/slide-01.jpg), [온도와 적용 조건](../assets/references/bread-carousel-one-sentence-20261207/slide-03.jpg)
-- [실천 불편 한 문장](../assets/references/bread-carousel-one-sentence-20261207/slide-06.jpg), [제품의 도움 한 문장](../assets/references/bread-carousel-one-sentence-20261207/slide-07.jpg)
-- [판매처](../assets/references/bread-carousel-one-sentence-20261207/slide-08.jpg), [혜택](../assets/references/bread-carousel-one-sentence-20261207/slide-09.jpg), [로고 엔딩](../assets/references/bread-carousel-one-sentence-20261207/slide-10.jpg)
+- [최신 10페이지 미리보기](https://drive.google.com/file/d/1WqNQozUBZyZhBewjc-Okm4xWsfuiSlqE/view)
+- [질문형 표지](https://drive.google.com/file/d/14lAB3CchuJAch29ldLeN0sMCu68ahtkz/view), [온도와 적용 조건](https://drive.google.com/file/d/1KSPONDpoB7P8BnPnT0J0X4s2fXIqWEK5/view)
+- [실천 불편 한 문장](https://drive.google.com/file/d/19T17p58qzl3fjqf7Ip1vNsGaFijYVN29/view), [제품의 도움 한 문장](https://drive.google.com/file/d/1zxmROKRIWyYnrRNWv6CmZacyyjJ07v2l/view)
+- [판매처](https://drive.google.com/file/d/1avgryeNUXvqsnn3G6B6oQ99SnPPzD_pq/view), [혜택](https://drive.google.com/file/d/1IMLDttz_s_alIZv_QW1Cq90f7yQj-2UR/view), [로고 엔딩](https://drive.google.com/file/d/1nVkqOS9HvXAd1GXiARdLDOtibENjX7ex/view)
 - [페이지별 문장](../assets/references/bread-carousel-one-sentence-20261207/cards-text.json), [캡션](../assets/references/bread-carousel-one-sentence-20261207/caption.txt), [편집본과 게시 기록](../assets/references/bread-carousel-one-sentence-20261207/reference.json)
 - [미리캔버스 편집본](https://www.miricanvas.com/v2/design2/0f7a59e9-fb61-4801-bb04-251252ba7336), [Instagram](https://www.instagram.com/p/DgoSBu0Gkyk/), [Threads](https://www.threads.com/@unoxmall/post/DgoSEeeGkA3)
 
 배치와 표현 방식의 참고이며 사진, 글, 할인액을 다음 편에 그대로 반복하지 않는다. 가격과 계정 연결은 실행 시 다시 확인한다. 제품의 정확한 외형은 등록된 실제 제품 자료가 기준이다.
 
-이전 [발효 v4 미리보기](../assets/references/fermentation-carousel-v4/preview.jpg), [과거 Canva 편집 원본](../assets/references/fermentation-carousel-v4/editable-source.zip)은 이력으로 보존한다. Canva HTML ZIP을 미리캔버스가 편집 가능하게 가져온다고 가정하지 않는다. 초기 참고 계정은 baebestory이며 타인의 문구나 아트워크를 복제하지 않는다.
+이전 [발효 v4 미리보기](https://drive.google.com/file/d/1-wITDisYCgsAKKRdpc4ndEbvBh034gTd/view), [과거 Canva 편집 원본](../assets/references/fermentation-carousel-v4/editable-source.zip)은 이력으로 보존한다. Canva HTML ZIP을 미리캔버스가 편집 가능하게 가져온다고 가정하지 않는다. 초기 참고 계정은 baebestory이며 타인의 문구나 아트워크를 복제하지 않는다.
 
 ## 인캠 캐러셀 기획과 검수
 

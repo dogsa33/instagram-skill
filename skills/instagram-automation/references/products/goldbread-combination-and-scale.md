@@ -12,8 +12,8 @@
 
 | 장면 | 원본 이미지 사본 | 원래 파일명 |
 |---|---|---|
-| 적층 정면 | [stack-front.png](../../assets/products/goldbread-combination/stack-front.png) | KakaoTalk_20261125_180039523.png |
-| 적층 정면 45도 | [stack-45.png](../../assets/products/goldbread-combination/stack-45.png) | KakaoTalk_20261125_174257170.png |
+| 적층 정면 | [stack-front.png](https://drive.google.com/file/d/1PzNvYKooWx6Nq58B9_d_gTcNEzbCaLuV/view) | KakaoTalk_20261125_180039523.png |
+| 적층 정면 45도 | [stack-45.png](https://drive.google.com/file/d/1brZes5Nlc9_DPt0veS308Dt_2KVY_yLC/view) | KakaoTalk_20261125_174257170.png |
 
 사진은 사용자 지정 외관 기준이며 실측 치수·현장 설치 검사 자료라고 주장하지 않는다. 장면에 맞는 적층 이미지를 직접 확인하고 현재 모델에 맞는 참조로 사용한다. 컷마다 상하 순서·두 계기판·문·로고가 섞이거나, 두 제품이 하나의 장비로 합쳐지지 않도록 검수한다. 단순한 카메라 이동으로 시작하며 복잡한 분리·이동·도어 조작은 실제 작동 근거와 제작 지원이 있을 때만 계획한다.
 

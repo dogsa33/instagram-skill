@@ -22,11 +22,11 @@
 
 | 용도 | Skill에 보관한 파일 | 사용자가 제공한 원래 파일명 |
 |---|---|---|
-| 정면: 양문·손잡이·우측 세로 로고·내부 구조 | [front.png](../../assets/products/goldbread-sw-1211/front.png) | KakaoTalk_20261125_175640247.png |
-| 측면: 깊이·패널·상부 구조 | [side.png](../../assets/products/goldbread-sw-1211/side.png) | KakaoTalk_20261125_175640701.png |
-| 후면: 패널·케이블·상단 부품의 위치 | [rear.png](../../assets/products/goldbread-sw-1211/rear.png) | KakaoTalk_20261125_175641118.png |
-| 정면 45도: 제품 전체와 입체 형태, 대표 장면 후보 | [hero-45.png](../../assets/products/goldbread-sw-1211/hero-45.png) | KakaoTalk_20261125_171804181.png |
-| 사용자가 실물로 제공한 계기판: 버튼·표시창·색·문자 | [control-panel-real.jpg](../../assets/products/goldbread-sw-1211/control-panel-real.jpg) | KakaoTalk_20261125_171253222.jpg |
+| 정면: 양문·손잡이·우측 세로 로고·내부 구조 | [front.png](https://drive.google.com/file/d/1aUp3j7w51PAxmpwucDl9Qw74on3oeDuZ/view) | KakaoTalk_20261125_175640247.png |
+| 측면: 깊이·패널·상부 구조 | [side.png](https://drive.google.com/file/d/1cO5nVKv9YInPPJjiowO0C_ofGrJqxLtM/view) | KakaoTalk_20261125_175640701.png |
+| 후면: 패널·케이블·상단 부품의 위치 | [rear.png](https://drive.google.com/file/d/1sBBSarM925uVkvbEtbyI_tuBbQKXfeBf/view) | KakaoTalk_20261125_175641118.png |
+| 정면 45도: 제품 전체와 입체 형태, 대표 장면 후보 | [hero-45.png](https://drive.google.com/file/d/1txzzQ5s-m52tsH9xOWxkj7p224iCXG4b/view) | KakaoTalk_20261125_171804181.png |
+| 사용자가 실물로 제공한 계기판: 버튼·표시창·색·문자 | [control-panel-real.jpg](https://drive.google.com/file/d/1S-_cR4jUqGHj820Qya06cXZkCUAimTLQ/view) | KakaoTalk_20261125_171253222.jpg |
 
 계기판 세부는 마지막 사진을 우선한다. 다른 외관 자료의 보정 여부는 검증되지 않았으며 충돌하면 임의로 보완하지 않는다. 켜지지 않은 표시창 사진에서 실제 점등 색·숫자나 작동 순서를 만들어내지 않는다. 모든 사진을 모델에 동시에 넣을 수 있다고 가정하지 않고 현재 Kling 입력 역할·수량에 맞는 파일을 선택한다.
 
